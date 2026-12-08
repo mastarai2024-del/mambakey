@@ -9,7 +9,7 @@
 覆盖 Android、iOS 与 HarmonyOS NEXT（华为 Pura X 专优） · 适配智己 L6 / L7 / LS6 / LS7 / LS8 / LS9（纯电与增程）
 
 <p>
-  <a href="https://github.com/mastarai2024-del/mambakey/releases/latest"><strong>前往下载最新版（v1.7.0）</strong></a>
+  <a href="https://github.com/mastarai2024-del/mambakey/releases/latest"><strong>前往下载最新版（v1.7.1）</strong></a>
   &nbsp;·&nbsp;
   <a href="#安装指南">安装指南</a>
   &nbsp;·&nbsp;
@@ -28,11 +28,11 @@
 
 > 本仓库仅面向车友提供编译完成的客户端安装包，全部版本均可在 [GitHub Releases 最新版页面](https://github.com/mastarai2024-del/mambakey/releases/latest) 直接获取。
 
-| 平台 | 适用设备 | 发布包格式与文件名（`v1.7.0`） | 安装方式与说明 | 下载入口 |
+| 平台 | 适用设备 | 发布包格式与文件名（`v1.7.1`） | 安装方式与说明 | 下载入口 |
 | :--- | :--- | :--- | :--- | :---: |
-| **Android** | 安卓手机 / 平板 / 桌面 4×2 控车小组件 | 持久化签名 `.apk`<br>`MambaKey_v1.7.0_b26120802.apk` | **下载即装**；固定签名，支持旧版无缝覆盖升级，账号与本地充电账本自动保留 | [下载 APK](https://github.com/mastarai2024-del/mambakey/releases/latest) |
-| **iOS** | iPhone / 折叠屏 / iPad / 桌面与锁屏小组件 | 纯净未签名 `.ipa`<br>`MambaKey_v1.7.0_iOS_b26120802_unsigned.ipa` | 需通过 **SideStore / AltStore / TrollStore** 或个人证书重签安装（详见下方教程） | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/latest) |
-| **HarmonyOS NEXT** | 华为手机 / **华为 Pura X 阔折叠 7 姿态专优** | 纯净未签名 `.hap`<br>`MambaKey_v1.7.0_HarmonyOS_PuraX_b26120802_unsigned.hap` | 不含个人设备信息；需使用**华为个人开发者免费调试证书**自签后安装（详见下方教程） | [下载 HAP](https://github.com/mastarai2024-del/mambakey/releases/latest) |
+| **Android** | 安卓手机 / 平板 / 桌面 4×2 控车小组件 | 持久化签名 `.apk`<br>`MambaKey_v1.7.1_b26120901.apk` | **下载即装**；固定签名，支持旧版无缝覆盖升级，账号与本地充电账本自动保留 | [下载 APK](https://github.com/mastarai2024-del/mambakey/releases/latest) |
+| **iOS** | iPhone / 折叠屏 / iPad / 桌面与锁屏小组件 | 纯净未签名 `.ipa`<br>`MambaKey_v1.7.1_iOS_b26120901_unsigned.ipa` | 需通过 **SideStore / AltStore / TrollStore** 或个人证书重签安装（详见下方教程） | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/latest) |
+| **HarmonyOS NEXT** | 华为手机 / **华为 Pura X 阔折叠 7 姿态专优** | 纯净未签名 `.hap`<br>`MambaKey_v1.7.1_HarmonyOS_PuraX_b26120901_unsigned.hap` | 不含个人设备信息；需使用**华为个人开发者免费调试证书**自签后安装（详见下方教程） | [下载 HAP](https://github.com/mastarai2024-del/mambakey/releases/latest) |
 
 ---
 
@@ -40,7 +40,7 @@
 
 ### 1. Android（下载即装，支持旧版无缝升级）
 
-1. 在手机浏览器打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.7.0_b26120802.apk`。
+1. 在手机浏览器打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.7.1_b26120901.apk`。
 2. 点击安装包按系统引导完成安装；如弹出「允许安装未知来源应用」或安全提醒，选择允许本次安装即可。
 3. **旧版车友升级提示**：请**直接覆盖安装**，不要先卸载旧版。本版延续原应用标识与持久签名证书，覆盖升级后已登录账号、蓝牙钥匙配置、个人偏好与历史充电账本都会完整保留。后续有新版发布时，也可直接在 App 内一键下载并安装更新。
 
@@ -52,7 +52,7 @@
 
 #### 方式一：SideStore / AltStore（免费推荐，适合多数车友）
 1. 首次使用需在电脑上安装 [SideStore](https://sidestore.io/) 或 [AltStore](https://altstore.io/)，用数据线连接 iPhone，按官方引导把引导器安装到手机，并登录自己的 Apple ID。
-2. 在手机 Safari 打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.7.0_iOS_b26120802_unsigned.ipa` 到「文件」App。
+2. 在手机 Safari 打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.7.1_iOS_b26120901_unsigned.ipa` 到「文件」App。
 3. 在「文件」中长按或点开该 `.ipa`，选择「共享 → 用 SideStore（或 AltStore）打开」，等待几秒即可自动签名并安装到桌面。
 4. 免费 Apple ID 签名有效期为 7 天：使用 **SideStore** 可在手机连接 Wi-Fi 时一键续签，无需再连电脑；使用 AltStore 需在同局域网连接电脑刷新。
 
@@ -78,7 +78,7 @@
    - 在后台新建应用项目，生成并下载个人调试证书（`.cer`）、密钥文件（`.p12`）与调试 Profile（`.p7b`）。
 2. **对 `.hap` 执行签名**：
    - 在电脑安装华为官方 [DevEco Studio](https://developer.huawei.com/consumer/cn/deveco-studio/)（内置命令行签名工具 `hap-sign-tool`）。
-   - 下载本仓库最新版的 `MambaKey_v1.7.0_HarmonyOS_PuraX_b26120802_unsigned.hap`，使用你自己的 `.p12`、`.cer` 与 `.p7b` 完成签名，生成已签名安装包。
+   - 下载本仓库最新版的 `MambaKey_v1.7.1_HarmonyOS_PuraX_b26120901_unsigned.hap`，使用你自己的 `.p12`、`.cer` 与 `.p7b` 完成签名，生成已签名安装包。
    - **包名对齐提示**：由于华为开发者平台要求应用包名全局唯一，如果你使用自己新建项目的调试 Profile（`.p7b`）直接重签时遇到包名不匹配提示，需先将安装包内的应用包名对齐为你在后台注册的包名后再执行签名，或优先通过下方 AGC「邀请测试」通道安装。
 3. **安装到华为手机**：
    - 手机开启 USB 调试并连接电脑，在电脑终端执行 `hdc install <已签名文件名>.hap` 即可完成安装。
@@ -126,9 +126,9 @@
 
 ## 常见问题 FAQ
 
-### 1. 后续怎么升级新版？旧版升级 MambaKey v1.7.0 会不会丢数据？
+### 1. 后续怎么升级新版？旧版升级 MambaKey v1.7.1 会不会丢数据？
 
-- **自动与手动检查更新**：安装 `v1.7.0` 后，App 会在启动后自动检测新版本，你也可以随时在「我的 → 偏好与工具 → 更新新版」手动检查。Android 可在应用内一键下载并校验后直接安装；iOS 与 HarmonyOS NEXT 可一键跳转下载页或复制下载直链，按上方签名步骤更新。
+- **自动与手动检查更新**：安装 `v1.7.1` 后，App 会在启动后自动检测新版本，你也可以随时在「我的 → 偏好与工具 → 更新新版」手动检查。Android 可在应用内一键下载并校验后直接安装；iOS 与 HarmonyOS NEXT 可一键跳转下载页或复制下载直链，按上方签名步骤更新。
 - **Android 升级数据保留**：**不会丢失。** 本版沿用相同应用标识与固定签名证书，请直接覆盖安装，原有登录账号、蓝牙钥匙配置、个性化设置与历史充电账本都会自动保留。切勿先卸载旧版，否则系统会清空本地数据。
 - **iOS / HarmonyOS NEXT 升级数据保留**：只要继续使用同一 Apple ID 或同一套个人签名配置覆盖安装，本地账号与充电记录同样会自动保留；如果更换了签名证书导致系统识别为新应用，只需重新登录账号即可。
 
