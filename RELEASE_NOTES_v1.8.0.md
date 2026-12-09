@@ -1,6 +1,6 @@
-# MambaKey v1.8.0 (Black Mamba) · 三端统一 Build 26120904
+# MambaKey v1.8.0 (Black Mamba) · Android & HarmonyOS `b26120904` / iOS `b26120905`
 
-本次更新正式推出全新默认旗舰主题 **「黑曼巴 · 暗夜御境」**，全面重构 **3D 展厅光影舞台** 与 **首页驾驶舱布局**，并同步完成 **折叠屏内外屏 / 华为 Pura X 7 姿态适配** 及 **Android 系统渲染清屏加固**。Android、iOS 与 HarmonyOS NEXT 三端统一升级至 `v1.8.0 (Build 26120904)` 并同步发布。
+本次更新正式推出全新默认旗舰主题 **「黑曼巴 · 暗夜御境」**，全面重构 **3D 展厅光影舞台** 与 **首页驾驶舱布局**，并同步完成 **折叠屏内外屏 / 华为 Pura X 7 姿态适配**、**Android 系统渲染清屏加固** 以及 **iOS 蓝牙钥匙免官方 App 直连握手与新机白名单入槽优化**（iOS 端已升级至 `Build 26120905`）。
 
 ---
 
@@ -16,6 +16,9 @@
 - **三端折叠屏适配与显示稳定性加固**
   - 完成折叠屏内外屏及 **华为 Pura X 阔折叠全 7 姿态** 的黑曼巴主题与满宽底栏适配，外屏与分屏小视口同样紧凑不裁切。
   - 针对 Android 系统 WebView 渲染层完成全面清屏加固，彻底消除复杂材质下的瓦片残影与抽屉白屏隐患，三端视觉一致性进一步提升。
+- **iOS 蓝牙数字钥匙连接专项优化（`Build 26120905`）**
+  - 优化未配对新机首次直连车辆的蓝牙握手链路，跳过易触发系统配对码弹窗的非必需配对策略特征，直通数字钥匙加密通道。
+  - 补齐新机首次钥匙入槽激活后的自动断连重连建会流程，新增服务特征确认后再记忆车辆设备、握手超时自愈及逐项蓝牙诊断日志，提升无官方 App 场景下的连接成功率。
 
 ---
 
@@ -24,7 +27,7 @@
 | 平台 | 文件名 | 大小 | 类型与安装提示 |
 | :--- | :--- | :---: | :--- |
 | **Android** | `MambaKey_v1.8.0_b26120904.apk` | `15.90 MiB`（`16,669,577` B） | **持久化签名，下载即装**；支持旧版直接覆盖升级，账号与本地充电账本自动保留（请勿先卸载旧版） |
-| **iOS** | `MambaKey_v1.8.0_iOS_b26120904_unsigned.ipa` | `20.17 MiB`（`21,154,135` B） | **纯净未签名**；支持 SideStore / AltStore / TrollStore 或个人证书重签安装 |
+| **iOS** | `MambaKey_v1.8.0_iOS_b26120905_unsigned.ipa` | `20.13 MiB`（`21,111,984` B） | **纯净未签名（含蓝牙建连热修 `b26120905`）**；支持 SideStore / AltStore / TrollStore 或个人证书重签安装 |
 | **HarmonyOS NEXT** | `MambaKey_v1.8.0_HarmonyOS_PuraX_b26120904_unsigned.hap` | `24.07 MiB`（`25,239,872` B） | **华为 Pura X 全 7 姿态专优 + 桌面服务卡片，纯净未签名**；不含个人设备信息，请使用华为个人开发者免费调试证书自签后安装 |
 
 > 详细三端安装步骤与蓝牙权限设置请查阅仓库首页 [README.md](https://github.com/mastarai2024-del/mambakey#安装指南)。
@@ -37,7 +40,7 @@
 
 ```text
 fe9d4ec45ceb6a7e7ac6751679320dafeb681b04ef7c38ad983a3ad9f49270a2  MambaKey_v1.8.0_b26120904.apk
-91013a209dbc2b5f28423caee22532d53c2cab2297d89e946f81edcef7382260  MambaKey_v1.8.0_iOS_b26120904_unsigned.ipa
+54584df6bf39d2780fdd71368eabae27c020e044f358f397c9a1a8a4075d19e1  MambaKey_v1.8.0_iOS_b26120905_unsigned.ipa
 ce2c134ef3fe000984e8efcbd36b71d6d2fd84c12656485d72f00290f47a8c00  MambaKey_v1.8.0_HarmonyOS_PuraX_b26120904_unsigned.hap
 ```
 
