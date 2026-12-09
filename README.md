@@ -31,7 +31,7 @@
 | 平台 | 适用设备 | 发布包格式与文件名（`v1.7.2`） | 安装方式与说明 | 下载入口 |
 | :--- | :--- | :--- | :--- | :---: |
 | **Android** | 安卓手机 / 平板 / 桌面 4×2 控车小组件 | 持久化签名 `.apk`<br>`MambaKey_v1.7.2_b26120902.apk` | **下载即装**；固定签名，支持旧版无缝覆盖升级，账号与本地充电账本自动保留 | [下载 APK](https://github.com/mastarai2024-del/mambakey/releases/latest) |
-| **iOS** | iPhone / 折叠屏 / iPad / 桌面 2×2 & 4×2 小组件 | 纯净未签名 `.ipa`<br>`MambaKey_v1.7.2_iOS_b26120902_unsigned.ipa` | 需通过 **SideStore / AltStore / TrollStore** 或个人证书重签安装（详见下方教程） | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/latest) |
+| **iOS** | iPhone / 折叠屏 / iPad / 桌面 2×2 & 4×2 小组件 | 纯净未签名 `.ipa`<br>`MambaKey_v1.7.2_iOS_b26120903_unsigned.ipa` | 需通过 **SideStore / AltStore / TrollStore** 或个人证书重签安装（详见下方教程） | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/latest) |
 | **HarmonyOS NEXT** | 华为手机 / **华为 Pura X 阔折叠 7 姿态** / 桌面 4×2 & 2×2 服务卡片 | 纯净未签名 `.hap`<br>`MambaKey_v1.7.2_HarmonyOS_PuraX_b26120902_unsigned.hap` | 不含个人设备信息；需使用**华为个人开发者免费调试证书**自签后安装（详见下方教程） | [下载 HAP](https://github.com/mastarai2024-del/mambakey/releases/latest) |
 
 ---
@@ -52,7 +52,7 @@
 
 #### 方式一：SideStore / AltStore（免费推荐，适合多数车友）
 1. 首次使用需在电脑上安装 [SideStore](https://sidestore.io/) 或 [AltStore](https://altstore.io/)，用数据线连接 iPhone，按官方引导把引导器安装到手机，并登录自己的 Apple ID。
-2. 在手机 Safari 打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.7.2_iOS_b26120902_unsigned.ipa` 到「文件」App。
+2. 在手机 Safari 打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.7.2_iOS_b26120903_unsigned.ipa` 到「文件」App。
 3. 在「文件」中长按或点开该 `.ipa`，选择「共享 → 用 SideStore（或 AltStore）打开」，等待几秒即可自动签名并安装到桌面。
 4. 免费 Apple ID 签名有效期为 7 天：使用 **SideStore** 可在手机连接 Wi-Fi 时一键续签，无需再连电脑；使用 AltStore 需在同局域网连接电脑刷新。
 
