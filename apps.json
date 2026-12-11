@@ -1,0 +1,67 @@
+{
+  "name": "MambaKey 官方发布源",
+  "identifier": "com.im.carcontrol.mambakey.source",
+  "subtitle": "智己车主第三方三端纯净车控客户端（AltStore / SideStore / Feather）",
+  "description": "由 MambaKey 公开仓库维护的 iOS 自签订阅源。订阅一次后可在 SideStore / AltStore / Feather 内直接接收原生壳升级，日常界面与功能迭代支持 App 内免重签热更新。",
+  "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
+  "website": "https://github.com/mastarai2024-del/mambakey",
+  "sourceURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/apps.json",
+  "tintColor": "#111315",
+  "featuredApps": [
+    "com.im.carcontrol.ios"
+  ],
+  "apps": [
+    {
+      "name": "MambaKey",
+      "bundleIdentifier": "com.im.carcontrol.ios",
+      "developerName": "MambaKey Community",
+      "subtitle": "纯净轻快的智己车控客户端",
+      "localizedDescription": "MambaKey 是一款纯源码、零闭源二进制的智己车控客户端，支持 3D 车模展示、远程控车与双时段预约空调、蓝牙数字钥匙、扫码充电与电费账本、行程轨迹以及 2×2 / 4×2 桌面小组件。",
+      "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
+      "tintColor": "#111315",
+      "category": "utilities",
+      "version": "1.8.5",
+      "versionDate": "2026-12-11T19:15:00+08:00",
+      "versionDescription": "三端个人设置全面持久化与 iOS 私有钥匙串自动恢复、零凭证偏好备份导出/导入、3D 车模多部位改色搭配器、三端混淆加密前端热更新底座与 iOS 自签订阅源。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.5/MambaKey_v1.8.5_iOS_b26121104_unsigned.ipa",
+      "size": 21672934,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.8.5",
+          "buildVersion": "26121104",
+          "date": "2026-12-11T19:15:00+08:00",
+          "localizedDescription": "三端个人设置全面持久化与 iOS 私有钥匙串自动恢复、零凭证偏好备份导出/导入、3D 车模多部位改色搭配器、三端混淆加密前端热更新底座与 iOS 自签订阅源。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.5/MambaKey_v1.8.5_iOS_b26121104_unsigned.ipa",
+          "size": 21672934,
+          "minOSVersion": "17.0",
+          "sha256": "1a6e5dd8b448a7728b1a97e306cd8d95d0deb62922d88ceda1b531de13d7a5b7"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描公共充电桩二维码及条形码以发起扫码充电。",
+          "NSPhotoLibraryUsageDescription": "用于从系统相册选择充电桩二维码图片进行本地离线识别。",
+          "NSLocationWhenInUseUsageDescription": "用于获取当前手机定位以搜索周边充电站、计算驾车距离及预估到达时间。",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "用于在后台持续保持蓝牙数字钥匙稳定运行、获取周边充电站及离车自动闭锁定位辅助。",
+          "NSBluetoothAlwaysUsageDescription": "用于连接您的智己车辆数字钥匙并执行蓝牙解锁、闭锁、尾门与寻车控制。",
+          "NSBluetoothPeripheralUsageDescription": "用于蓝牙钥匙通信与车况同步。"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "MambaKey v1.8.5 已发布",
+      "identifier": "mambakey-release-v1.8.5-b26121104",
+      "caption": "三端个人设置全面持久化与 iOS 私有钥匙串自动恢复、零凭证偏好备份导出/导入、3D 车模多部位改色搭配器、三端混淆加密前端热更新底座与 iOS 自签订阅源。",
+      "date": "2026-12-11T19:15:00+08:00",
+      "tintColor": "#111315",
+      "appID": "com.im.carcontrol.ios",
+      "notify": false
+    }
+  ]
+}

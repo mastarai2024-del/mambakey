@@ -9,7 +9,7 @@
 覆盖 Android、iOS 与 HarmonyOS NEXT（华为 Pura X 专优） · 适配智己 L6 / L7 / LS6 / LS7 / LS8 / LS9（纯电与增程）
 
 <p>
-  <a href="https://github.com/mastarai2024-del/mambakey/releases/latest"><strong>前往下载最新版（v1.8.4）</strong></a>
+  <a href="https://github.com/mastarai2024-del/mambakey/releases/latest"><strong>前往下载最新版（v1.8.5）</strong></a>
   &nbsp;·&nbsp;
   <a href="#安装指南">安装指南</a>
   &nbsp;·&nbsp;
@@ -28,11 +28,11 @@
 
 > 本仓库仅面向车友提供编译完成的客户端安装包，全部版本均可在 [GitHub Releases 最新版页面](https://github.com/mastarai2024-del/mambakey/releases/latest) 直接获取。
 
-| 平台 | 适用设备 | 发布包格式与文件名（`v1.8.4`） | 安装方式与说明 | 下载入口 |
+| 平台 | 适用设备 | 发布包格式与文件名（`v1.8.5`） | 安装方式与说明 | 下载入口 |
 | :--- | :--- | :--- | :--- | :---: |
-| **Android** | 安卓手机 / 平板 / 桌面 4×2 控车小组件 | 持久化签名 `.apk`<br>`MambaKey_v1.8.4_b26121103.apk` | **下载即装**；固定签名，支持旧版无缝覆盖升级，账号与本地充电账本自动保留 | [下载 APK](https://github.com/mastarai2024-del/mambakey/releases/latest) |
-| **iOS** | iPhone / 折叠屏 / iPad / 桌面 2×2 & 4×2 小组件 | 纯净未签名 `.ipa`<br>`MambaKey_v1.8.4_iOS_b26121103_unsigned.ipa` | 需通过 **SideStore / AltStore / TrollStore** 或个人证书重签安装（详见下方教程） | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/latest) |
-| **HarmonyOS NEXT** | 华为手机 / **华为 Pura X 阔折叠 7 姿态** / 桌面 4×2 & 2×2 服务卡片 | 纯净未签名 `.hap`<br>`MambaKey_v1.8.4_HarmonyOS_PuraX_b26121103_unsigned.hap` | 不含个人设备信息；需使用**华为个人开发者免费调试证书**自签后安装（详见下方教程） | [下载 HAP](https://github.com/mastarai2024-del/mambakey/releases/latest) |
+| **Android** | 安卓手机 / 平板 / 桌面 4×2 控车小组件 | 持久化签名 `.apk`<br>`MambaKey_v1.8.5_b26121104.apk` | **下载即装**；固定签名，支持旧版无缝覆盖升级，账号、全部个人偏好与历史充电账本自动保留 | [下载 APK](https://github.com/mastarai2024-del/mambakey/releases/latest) |
+| **iOS** | iPhone / 折叠屏 / iPad / 桌面 2×2 & 4×2 小组件 | 纯净未签名 `.ipa`<br>`MambaKey_v1.8.5_iOS_b26121104_unsigned.ipa` | 支持通过 **SideStore / AltStore / Feather 订阅源**一键拉取，或通过 TrollStore / 个人证书重签安装（详见下方教程） | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/latest) |
+| **HarmonyOS NEXT** | 华为手机 / **华为 Pura X 阔折叠 7 姿态** / 桌面 4×2 & 2×2 服务卡片 | 纯净未签名 `.hap`<br>`MambaKey_v1.8.5_HarmonyOS_PuraX_b26121104_unsigned.hap` | 不含个人设备信息；需使用**华为个人开发者免费调试证书**自签后安装（详见下方教程） | [下载 HAP](https://github.com/mastarai2024-del/mambakey/releases/latest) |
 
 ---
 
@@ -40,7 +40,7 @@
 
 ### 1. Android（下载即装，支持旧版无缝升级）
 
-1. 在手机浏览器打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.8.4_b26121103.apk`。
+1. 在手机浏览器打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.8.5_b26121104.apk`。
 2. 点击安装包按系统引导完成安装；如弹出「允许安装未知来源应用」或安全提醒，选择允许本次安装即可。
 3. **旧版车友升级提示**：请**直接覆盖安装**，不要先卸载旧版。本版延续原应用标识与持久签名证书，覆盖升级后已登录账号、蓝牙钥匙配置、个人偏好与历史充电账本都会完整保留。后续有新版发布时，也可直接在 App 内一键下载并安装更新。
 
@@ -50,10 +50,10 @@
 
 由于 iOS 系统限制，未上架 App Store 的应用需要先用个人工具签名后才能安装到手机。以下 3 种方式任选其一：
 
-#### 方式一：SideStore / AltStore（免费推荐，适合多数车友）
+#### 方式一：SideStore / AltStore / Feather（免费推荐，支持官方软件源一键更新）
 1. 首次使用需在电脑上安装 [SideStore](https://sidestore.io/) 或 [AltStore](https://altstore.io/)，用数据线连接 iPhone，按官方引导把引导器安装到手机，并登录自己的 Apple ID。
-2. 在手机 Safari 打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.8.4_iOS_b26121103_unsigned.ipa` 到「文件」App。
-3. 在「文件」中长按或点开该 `.ipa`，选择「共享 → 用 SideStore（或 AltStore）打开」，等待几秒即可自动签名并安装到桌面。
+2. **推荐直接添加 MambaKey 软件源**：在 SideStore / AltStore / Feather 中选择「添加软件源」，粘贴 `https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/apps.json`，即可在软件源列表一键下载、重签安装与后续更新。
+3. 也可手动下载：在手机 Safari 打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.8.5_iOS_b26121104_unsigned.ipa` 到「文件」App，长按选择「共享 → 用 SideStore（或 AltStore）打开」完成安装。
 4. 免费 Apple ID 签名有效期为 7 天：使用 **SideStore** 可在手机连接 Wi-Fi 时一键续签，无需再连电脑；使用 AltStore 需在同局域网连接电脑刷新。
 
 #### 方式二：TrollStore 巨魔商店（支持对应系统版本的设备）
@@ -78,7 +78,7 @@
    - 在后台新建应用项目，生成并下载个人调试证书（`.cer`）、密钥文件（`.p12`）与调试 Profile（`.p7b`）。
 2. **对 `.hap` 执行签名**：
    - 在电脑安装华为官方 [DevEco Studio](https://developer.huawei.com/consumer/cn/deveco-studio/)（内置命令行签名工具 `hap-sign-tool`）。
-   - 下载本仓库最新版的 `MambaKey_v1.8.4_HarmonyOS_PuraX_b26121103_unsigned.hap`，使用你自己的 `.p12`、`.cer` 与 `.p7b` 完成签名，生成已签名安装包。
+   - 下载本仓库最新版的 `MambaKey_v1.8.5_HarmonyOS_PuraX_b26121104_unsigned.hap`，使用你自己的 `.p12`、`.cer` 与 `.p7b` 完成签名，生成已签名安装包。
    - **包名对齐提示**：由于华为开发者平台要求应用包名全局唯一，如果你使用自己新建项目的调试 Profile（`.p7b`）直接重签时遇到包名不匹配提示，需先将安装包内的应用包名对齐为你在后台注册的包名后再执行签名，或优先通过下方 AGC「邀请测试」通道安装。
 3. **安装到华为手机**：
    - 手机开启 USB 调试并连接电脑，在电脑终端执行 `hdc install <已签名文件名>.hap` 即可完成安装。
@@ -91,6 +91,9 @@
 
 ## 核心亮点
 
+- **3D 车模多部位改色搭配器**：首页展厅右上角新增「改色」快捷入口，打开不遮挡车模的实时搭配面板，可自由切换官方车漆、流行改色膜与自定义颜色质感，以及轮毂、卡钳与自动开前门后的内饰配色；按车辆独立保存，多车切换互不干扰。
+- **三端全量设置持久化与零凭证备份恢复**：续航模式（实际 / CLTC）、空调 150 分钟时长与默认温度、主题与深浅色、快捷按键排序、防误触开关、3D/2D 开关与补能估算全部纳入原生持久存储，覆盖升级不重置且自动联动桌面小组件；iOS 同签名卸载重装后还会通过本机私有钥匙串自动恢复常用设置，同时三端均在「我的 → 地图与高级工具」提供不含账号凭证与隐私信息的偏好备份导出/导入功能。
+- **应用内前端热更新与 iOS 自签订阅源**：三端内置带加密签名校验与异常自动回滚的前端热更新机制，后续常规界面与体验更新可在 App 内一键生效无需重新装包；iOS 端同步开放 SideStore / AltStore / Feather 软件源 `https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/apps.json`，重签升级更省心。
 - **首页双温实时标注与清爽四大主菜单**：首页展厅状态栏直接并列显示当前**车内温度**与**车外温度**（`℃`），一眼掌握座舱与外界冷暖；「充电」整合「找桩地图 / 充电账本」分段切换，「出行」直达历史行程与月度里程，「我的」采用高频双卡 + 三分组并拆分为 7 个独立二级页，常用设置一步触达。
 - **全新默认旗舰主题「黑曼巴 · 暗夜御境」**：延续 MambaKey 曜黑主标基因，新安装默认呈现黑曼巴视觉体系，且**深/浅双模严格跟随你的选择**；提供 **4 档金属光韵**（液态暗铬 / 秘境香槟 / 毒牙幽紫 / 寒玉毒瞳）与 **50+ 锋刃定制图标**，首页重排为投影舞台置顶 + 腕表动力仪表卡 + 双列切削黑铬机械控制台 + 满宽实底刃锋底栏，并完整保留「标准极简」与「鬼灭之刃」主题随时零残留切换。
 - **3D 展厅光影舞台与高频控车**：升级 3D 展厅顶置聚光投影灯 + 双冷铂轮廓逆光（纯黑车漆同样棱角分明）+ 地面精密刻度/弧刃投影光池与 1.4 秒迎宾扫光，支持官方车漆与自定义车牌；集成门锁、车窗透气、掀背尾门、寻车、空调、哨兵、充电口盖、座舱净化、前挡除霜、方向盘及座椅加热等 12 项常用控车，支持长按自定义排序，并内置行车与非 P 挡误触保护。
@@ -128,11 +131,11 @@
 
 ## 常见问题 FAQ
 
-### 1. 后续怎么升级新版？旧版升级 MambaKey v1.8.4 会不会丢数据？
+### 1. 后续怎么升级新版？旧版升级 MambaKey v1.8.5 会不会丢数据？
 
-- **自动与手动检查更新**：安装 `v1.8.4` 后，App 会在启动后自动检测新版本，你也可以随时在「我的 → 关于 MambaKey → 更新新版」手动检查。Android 可在应用内一键下载并校验后直接安装；iOS 与 HarmonyOS NEXT 可一键跳转下载页或复制下载直链，按上方签名步骤更新。
-- **Android 升级数据保留**：**不会丢失。** 本版沿用相同应用标识与固定签名证书，请直接覆盖安装，原有登录账号、蓝牙钥匙配置、个性化设置与历史充电账本都会自动保留。切勿先卸载旧版，否则系统会清空本地数据。
-- **iOS / HarmonyOS NEXT 升级数据保留**：只要继续使用同一 Apple ID 或同一套个人签名配置覆盖安装，本地账号与充电记录同样会自动保留；如果更换了签名证书导致系统识别为新应用，只需重新登录账号即可。
+- **自动检查更新、前端热更新与 iOS 订阅源**：安装 `v1.8.5` 后，App 会在启动后自动检测新版本，也可随时在「我的 → 关于 MambaKey → 更新新版」手动检查。后续日常界面与体验迭代可通过 App 内置热更新一键生效（异常时自动回退内置保底版本）；涉及整包升级时，Android 支持应用内下载校验安装，iOS 可通过 SideStore / AltStore / Feather 订阅源一键拉取重签，HarmonyOS NEXT 支持直达下载页更新。
+- **覆盖升级设置全保留**：本版全面升级为三端原生统一偏好存储，覆盖安装后，**CLTC / 实际续航、空调 150 分钟时长与默认温度、深浅色与主题、快捷按键、防误触、3D/2D 开关、补能估算及 3D 改色方案**均会完整保留并自动迁移旧版设置。
+- **卸载重装或换机迁移**：Android 与 HarmonyOS NEXT 覆盖安装请勿先卸载旧版；iOS 使用同一 Apple ID / 同签名工具卸载重装后，本机私有钥匙串会自动恢复常用非敏感偏好。如需换机或更换签名重装，可先在「我的 → 地图与高级工具 → 偏好设置备份与恢复」导出配置文件或复制配置码（不含任何登录凭据、车牌、VIN 或高德密钥），装好新版后一键导入恢复。
 - **主题升级说明**：全新安装默认启用「黑曼巴 · 暗夜御境」旗舰主题，并严格尊重你选择的浅色或深色外观；如果你是从旧版覆盖升级且此前保存过其他主题，升级后会保留你的原设定，可随时前往「我的 → 主题」一键切换体验黑曼巴及 4 档金属光韵。
 
 ### 2. 蓝牙无感靠近解锁 / 离车闭锁不稳定，怎么设置权限？
