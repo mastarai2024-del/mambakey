@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.8.5",
-      "versionDate": "2026-12-11T19:15:00+08:00",
-      "versionDescription": "三端个人设置全面持久化与 iOS 私有钥匙串自动恢复、零凭证偏好备份导出/导入、3D 车模多部位改色搭配器、三端混淆加密前端热更新底座与 iOS 自签订阅源。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.5/MambaKey_v1.8.5_iOS_b26121104_unsigned.ipa",
-      "size": 21672934,
+      "version": "1.8.6",
+      "versionDate": "2026-12-12T03:07:42Z",
+      "versionDescription": "充电方式、功率与剩余时间集中显示。行驶中可查看挡位和车速，轻点查看车况与胎压。车内外温度移至空调卡，开启空调后依然可见。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.6/MambaKey_v1.8.6_iOS_b26121201_unsigned.ipa",
+      "size": 21674872,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.8.6",
+          "buildVersion": "26121201",
+          "date": "2026-12-12T03:07:42Z",
+          "localizedDescription": "充电方式、功率与剩余时间集中显示。行驶中可查看挡位和车速，轻点查看车况与胎压。车内外温度移至空调卡，开启空调后依然可见。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.6/MambaKey_v1.8.6_iOS_b26121201_unsigned.ipa",
+          "size": 21674872,
+          "minOSVersion": "17.0",
+          "sha256": "7837481128c4d5da9b988a26c3eb5a1e51344d112e646217f872be21cfe842b9"
+        },
         {
           "version": "1.8.5",
           "buildVersion": "26121104",
@@ -55,10 +65,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.8.5 已发布",
-      "identifier": "mambakey-release-v1.8.5-b26121104",
-      "caption": "三端个人设置全面持久化与 iOS 私有钥匙串自动恢复、零凭证偏好备份导出/导入、3D 车模多部位改色搭配器、三端混淆加密前端热更新底座与 iOS 自签订阅源。",
-      "date": "2026-12-11T19:15:00+08:00",
+      "title": "MambaKey v1.8.6 已发布",
+      "identifier": "mambakey-release-v1.8.6-b26121201",
+      "caption": "充电方式、功率与剩余时间集中显示。行驶中可查看挡位和车速，轻点查看车况与胎压。车内外温度移至空调卡，开启空调后依然可见。",
+      "date": "2026-12-12T03:07:42Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
