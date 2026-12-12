@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.8.7",
-      "versionDate": "2026-12-12T08:38:00Z",
-      "versionDescription": "新版控车首页支持滑动调温和车模改色对比，改进了找桩、充电账本、行程与折叠屏布局。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.7/MambaKey_v1.8.7_iOS_b26121220_unsigned.ipa",
-      "size": 21767803,
+      "version": "1.9.0",
+      "versionDate": "2026-12-12T20:38:36Z",
+      "versionDescription": "控车按键与车况分区，按座位调整冷暖。优化找桩、出行、账号菜单和折叠屏布局，修复切车后旧确认与回执干扰。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.0/MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa",
+      "size": 21793025,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.0",
+          "buildVersion": "26121221",
+          "date": "2026-12-12T20:38:36Z",
+          "localizedDescription": "控车按键与车况分区，按座位调整冷暖。优化找桩、出行、账号菜单和折叠屏布局，修复切车后旧确认与回执干扰。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.0/MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa",
+          "size": 21793025,
+          "minOSVersion": "17.0",
+          "sha256": "80388413f2ae420f3c0d36b1495e9078b3a0ad365b8f520338291aeb1301028c"
+        },
         {
           "version": "1.8.7",
           "buildVersion": "26121220",
@@ -75,10 +85,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.8.7 已发布",
-      "identifier": "mambakey-release-v1.8.7-b26121220",
-      "caption": "新版控车首页支持滑动调温和车模改色对比，改进了找桩、充电账本、行程与折叠屏布局。",
-      "date": "2026-12-12T08:38:00Z",
+      "title": "MambaKey v1.9.0 已发布",
+      "identifier": "mambakey-release-v1.9.0-b26121221",
+      "caption": "控车按键与车况分区，按座位调整冷暖。优化找桩、出行、账号菜单和折叠屏布局，修复切车后旧确认与回执干扰。",
+      "date": "2026-12-12T20:38:36Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
