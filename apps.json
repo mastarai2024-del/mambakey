@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.8.6",
-      "versionDate": "2026-12-12T03:07:42Z",
-      "versionDescription": "充电方式、功率与剩余时间集中显示。行驶中可查看挡位和车速，轻点查看车况与胎压。车内外温度移至空调卡，开启空调后依然可见。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.6/MambaKey_v1.8.6_iOS_b26121201_unsigned.ipa",
-      "size": 21674872,
+      "version": "1.8.7",
+      "versionDate": "2026-12-12T08:38:00Z",
+      "versionDescription": "新版控车首页支持滑动调温和车模改色对比，改进了找桩、充电账本、行程与折叠屏布局。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.7/MambaKey_v1.8.7_iOS_b26121220_unsigned.ipa",
+      "size": 21767803,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.8.7",
+          "buildVersion": "26121220",
+          "date": "2026-12-12T08:38:00Z",
+          "localizedDescription": "新版控车首页支持滑动调温和车模改色对比，改进了找桩、充电账本、行程与折叠屏布局。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.7/MambaKey_v1.8.7_iOS_b26121220_unsigned.ipa",
+          "size": 21767803,
+          "minOSVersion": "17.0",
+          "sha256": "0ae0918ec1d837cd592159bef6b8c29d5e472b3e2865e2ddf17415e20b2dd59e"
+        },
         {
           "version": "1.8.6",
           "buildVersion": "26121201",
@@ -65,10 +75,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.8.6 已发布",
-      "identifier": "mambakey-release-v1.8.6-b26121201",
-      "caption": "充电方式、功率与剩余时间集中显示。行驶中可查看挡位和车速，轻点查看车况与胎压。车内外温度移至空调卡，开启空调后依然可见。",
-      "date": "2026-12-12T03:07:42Z",
+      "title": "MambaKey v1.8.7 已发布",
+      "identifier": "mambakey-release-v1.8.7-b26121220",
+      "caption": "新版控车首页支持滑动调温和车模改色对比，改进了找桩、充电账本、行程与折叠屏布局。",
+      "date": "2026-12-12T08:38:00Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
