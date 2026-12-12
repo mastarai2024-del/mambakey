@@ -34,9 +34,9 @@
 <summary>核对三个安装包的 SHA-256</summary>
 
 ```text
-8767a1f0b682ee9426f06ad003232ae7e14b7877a2469793e2a33b6307370c66  MambaKey_v1.9.0_b26121221.apk
-456e4f607e60a51167227fe1975b02b402aa3461792ce9025392f4ffdf17f8f7  MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa
-c8d86e4d78edc02dc29b7fdb304fa83467944b5e431cfa0468420e3e81878cfe  MambaKey_v1.9.0_HarmonyOS_PuraX_b26121221_unsigned.hap
+f965a4a98f664edf58d6076d2fe45ab2435caf45a94343c5fe89e95fe3560676  MambaKey_v1.9.0_b26121221.apk
+9bff058a465c197f9f4698aeb426696c48c61a77ad4f5ffead252acb2fec62fe  MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa
+84def5f3d710b02cba5624a4462eee5d6ce306b0462252fdf2965c6bd31aa3a9  MambaKey_v1.9.0_HarmonyOS_PuraX_b26121221_unsigned.hap
 ```
 
 </details>
