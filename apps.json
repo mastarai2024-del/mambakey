@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.1",
-      "versionDate": "2026-12-13T02:35:23Z",
-      "versionDescription": "纯电与增程切车后按当前车显示续航，找桩筛选按站点数据调整，桌面卡片支持跟随主题。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.1/MambaKey_v1.9.1_iOS_b26121301_unsigned.ipa",
-      "size": 21921778,
+      "version": "1.9.3",
+      "versionDate": "2026-12-13T12:52:03Z",
+      "versionDescription": "优化车控反馈，新增离车检查和按日停车能耗。旧版请先签名安装完整版。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.3/MambaKey_v1.9.3_iOS_b26121303_unsigned.ipa",
+      "size": 21948314,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.3",
+          "buildVersion": "26121303",
+          "date": "2026-12-13T12:52:03Z",
+          "localizedDescription": "优化车控反馈，新增离车检查和按日停车能耗。旧版请先签名安装完整版。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.3/MambaKey_v1.9.3_iOS_b26121303_unsigned.ipa",
+          "size": 21948314,
+          "minOSVersion": "17.0",
+          "sha256": "5138027f9df77182aa34fa387b13650b2b040d17a2a5c202ed9e87dd3445c0c6"
+        },
         {
           "version": "1.9.1",
           "buildVersion": "26121301",
@@ -95,10 +105,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.1 已发布",
-      "identifier": "mambakey-release-v1.9.1-b26121301",
-      "caption": "纯电与增程切车后按当前车显示续航，找桩筛选按站点数据调整，桌面卡片支持跟随主题。",
-      "date": "2026-12-13T02:35:23Z",
+      "title": "MambaKey v1.9.3 已发布",
+      "identifier": "mambakey-release-v1.9.3-b26121303",
+      "caption": "优化车控反馈，新增离车检查和按日停车能耗。旧版请先签名安装完整版。",
+      "date": "2026-12-13T12:52:03Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
