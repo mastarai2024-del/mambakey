@@ -9,7 +9,7 @@
 覆盖 Android、iOS 与 HarmonyOS NEXT（含华为 Pura X） · 适配智己 L6 / L7 / LS6 / LS7 / LS8 / LS9（纯电与增程）
 
 <p>
-  <a href="https://github.com/mastarai2024-del/mambakey/releases/latest"><strong>前往下载最新版（v1.9.0）</strong></a>
+  <a href="https://github.com/mastarai2024-del/mambakey/releases/latest"><strong>前往下载最新版（v1.9.1）</strong></a>
   &nbsp;·&nbsp;
   <a href="#安装指南">安装指南</a>
   &nbsp;·&nbsp;
@@ -26,28 +26,30 @@
 
 ## 三端下载入口
 
-新版把车门状态、温度和常用操作分开显示。座椅按位置调节冷暖，找桩页突出扫码入口。切车或换账号后，会关闭原来的操作确认框。
+从增程车切回纯电车时，续航不再带上上一辆车的油量。找桩页按站点提供的信息显示距离或充电速度筛选。桌面卡片也能跟随应用切换深浅色。
 
-[查看本版更新与安装包校验值](RELEASE_NOTES_v1.9.0.md)
+安卓覆盖升级后打开一次应用，原有卡片可以继续使用。若卡片颜色固定，点卡片右上角齿轮，在「卡片主题」选择「跟随应用」并保存。
+
+[查看本版更新与安装包校验值](RELEASE_NOTES_v1.9.1.md)
 
 <details>
 <summary>核对三个安装包的 SHA-256</summary>
 
 ```text
-f965a4a98f664edf58d6076d2fe45ab2435caf45a94343c5fe89e95fe3560676  MambaKey_v1.9.0_b26121221.apk
-9bff058a465c197f9f4698aeb426696c48c61a77ad4f5ffead252acb2fec62fe  MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa
-84def5f3d710b02cba5624a4462eee5d6ce306b0462252fdf2965c6bd31aa3a9  MambaKey_v1.9.0_HarmonyOS_PuraX_b26121221_unsigned.hap
+dcee004d05a81ee0f514d865fc7df31dffcbe0dc9923974bbef603e8333f0768  MambaKey_v1.9.1_b26121301.apk
+c17c37c8be4ba6e0ae92d8ad6e1e1f385eebd8586aeae303fe54345c8335514a  MambaKey_v1.9.1_iOS_b26121301_unsigned.ipa
+02560b23ad6879793a859915dc683b18878730ced4bbcdf9c5ec0325ac55de14  MambaKey_v1.9.1_HarmonyOS_PuraX_b26121301_unsigned.hap
 ```
 
 </details>
 
 > 本仓库仅面向车友提供编译完成的客户端安装包，本版可在 [GitHub Releases 最新版页面](https://github.com/mastarai2024-del/mambakey/releases/latest) 直接获取。
 
-| 平台 | 适用设备 | 发布包格式与文件名（`v1.9.0`） | 安装方式与说明 | 下载入口 |
+| 平台 | 适用设备 | 发布包格式与文件名（`v1.9.1`） | 安装方式与说明 | 下载入口 |
 | :--- | :--- | :--- | :--- | :---: |
-| **Android** | 安卓手机 / 平板 / 桌面 4×2 控车小组件 | 持久化签名 `.apk`<br>`MambaKey_v1.9.0_b26121221.apk` | **安装前请核对来源和校验值**。沿用原签名，可直接覆盖升级。 | [下载 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.0/MambaKey_v1.9.0_b26121221.apk) |
-| **iOS** | iPhone / 折叠屏 / iPad / 桌面 2×2 & 4×2 小组件 | 自签用 `.ipa`<br>`MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa` | 可用订阅源或下载 IPA，需自行签名安装 | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.0/MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa) |
-| **HarmonyOS NEXT** | 华为手机 / **华为 Pura X 阔折叠 7 姿态** / 桌面 4×2 & 2×2 服务卡片 | 纯净未签名 `.hap`<br>`MambaKey_v1.9.0_HarmonyOS_PuraX_b26121221_unsigned.hap` | 不含个人设备信息。需使用**华为个人开发者免费调试证书**自签后安装（详见下方教程） | [下载 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.0/MambaKey_v1.9.0_HarmonyOS_PuraX_b26121221_unsigned.hap) |
+| **Android** | 安卓手机 / 平板 / 桌面 4×2 控车小组件 | 持久化签名 `.apk`<br>`MambaKey_v1.9.1_b26121301.apk` | **安装前请核对来源和校验值**。沿用原签名，可直接覆盖升级。 | [下载 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.1/MambaKey_v1.9.1_b26121301.apk) |
+| **iOS** | iPhone / 折叠屏 / iPad / 桌面 2×2 & 4×2 小组件 | 自签用 `.ipa`<br>`MambaKey_v1.9.1_iOS_b26121301_unsigned.ipa` | 可用订阅源或下载 IPA，需自行签名安装 | [下载 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.1/MambaKey_v1.9.1_iOS_b26121301_unsigned.ipa) |
+| **HarmonyOS NEXT** | 华为手机 / **华为 Pura X 阔折叠 7 姿态** / 桌面 4×2 & 2×2 服务卡片 | 纯净未签名 `.hap`<br>`MambaKey_v1.9.1_HarmonyOS_PuraX_b26121301_unsigned.hap` | 不含个人设备信息。需使用**华为个人开发者免费调试证书**自签后安装（详见下方教程） | [下载 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.1/MambaKey_v1.9.1_HarmonyOS_PuraX_b26121301_unsigned.hap) |
 
 ---
 
@@ -55,7 +57,7 @@ f965a4a98f664edf58d6076d2fe45ab2435caf45a94343c5fe89e95fe3560676  MambaKey_v1.9.
 
 ### 1. Android（安装前请核对来源和校验值，支持同签名覆盖升级）
 
-1. 在手机浏览器打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.9.0_b26121221.apk`。
+1. 在手机浏览器打开 [最新版下载页](https://github.com/mastarai2024-del/mambakey/releases/latest)，下载 `MambaKey_v1.9.1_b26121301.apk`。
 2. 点击安装包按系统引导完成安装。核对安装来源和校验值，若提示签名不一致，请先取消安装。
 3. 升级时请**先备份重要记录，再覆盖安装**，不要先卸载旧版。本版沿用应用标识与签名证书。后续有新版发布时，也可直接在 App 内一键下载并安装更新。
 
@@ -65,8 +67,8 @@ f965a4a98f664edf58d6076d2fe45ab2435caf45a94343c5fe89e95fe3560676  MambaKey_v1.9.
 
 IPA 只含构建时的临时签名，没有 Apple 分发签名。请先用自己的有效证书或自签工具完成签名，再安装到手机。覆盖升级时请保持原有的应用标识和签名身份。
 
-1. **使用订阅源**。在支持软件源的签名工具中添加 `https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/apps.json`，选中 MambaKey v1.9.0，按提示完成重签与安装。
-2. **手动下载**。在[本版下载页](https://github.com/mastarai2024-del/mambakey/releases/tag/v1.9.0)下载 `MambaKey_v1.9.0_iOS_b26121221_unsigned.ipa`，核对校验值后导入自己的签名工具。签名有效期、桌面组件和后台蓝牙能力取决于证书、权限和设备。
+1. **使用订阅源**。在支持软件源的签名工具中添加 `https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/apps.json`，选中 MambaKey v1.9.1，按提示完成重签与安装。
+2. **手动下载**。在[本版下载页](https://github.com/mastarai2024-del/mambakey/releases/tag/v1.9.1)下载 `MambaKey_v1.9.1_iOS_b26121301_unsigned.ipa`，核对校验值后导入自己的签名工具。签名有效期、桌面组件和后台蓝牙能力取决于证书、权限和设备。
 
 ---
 
@@ -75,7 +77,7 @@ IPA 只含构建时的临时签名，没有 Apple 分发签名。请先用自己
 公开 HAP 不含个人设备配置，不能直接安装。请勿把调试证书、私钥或绑定设备的签名包分享给他人。
 
 1. 先在[华为开发者平台](https://developer.huawei.com/consumer/cn/)准备与应用标识、设备匹配的证书和调试配置。
-2. 在[本版下载页](https://github.com/mastarai2024-del/mambakey/releases/tag/v1.9.0)下载 `MambaKey_v1.9.0_HarmonyOS_PuraX_b26121221_unsigned.hap`，核对校验值，使用 DevEco Studio 的签名工具完成签名。
+2. 在[本版下载页](https://github.com/mastarai2024-del/mambakey/releases/tag/v1.9.1)下载 `MambaKey_v1.9.1_HarmonyOS_PuraX_b26121301_unsigned.hap`，核对校验值，使用 DevEco Studio 的签名工具完成签名。
 3. 连接自己的调试设备，执行 `hdc install <已签名文件名>.hap`。如果提示签名或包名不匹配，请先检查证书和设备配置，保留原有应用与数据。
 
 > 华为 Pura X 的外屏提供六个快捷操作，展开后可使用内屏。桌面还提供 4×2 控车卡片和 2×2 状态卡片。外屏与服务卡片能否使用，取决于设备、系统版本与签名配置。
@@ -91,7 +93,7 @@ IPA 只含构建时的临时签名，没有 Apple 分发签名。请先用自己
 - **找桩与充电**。筛选合作站、快充与超充，查看空闲枪位、地锁和分时电价，也可以把地址发送到车机。扫码或手动输码后，核对充电车辆、枪口、电价与可用权益，再确认启动。另选车辆时会显示两辆车的信息，方便核对。电费账本可查看月度统计和补记记录。
 - **查看出行与停车记录**。在日历里选择日期，查看行程、用电和近六个月里程。支持的车型还可以查看俯视、前后和左右驻车照片。
 - **账号和偏好**。在「我的」搜索设置，切换账号或车辆，管理每日签到、续航显示、主题、快捷操作和防误触确认。更换设备前可导出偏好设置，登录资料需要另行验证。
-- **检查更新**。支持启动时和手动检查更新。部分界面更新可以在应用内完成。本次 v1.9.0 需要完整安装包。安卓下载时可以继续阅读说明，iOS 可以使用自签订阅源。
+- **检查更新**。支持启动时和手动检查更新。部分界面更新可以在应用内完成。本次 v1.9.1 需要完整安装包。安卓下载时可以继续阅读说明，iOS 可以使用自签订阅源。
 - **先试用**。在登录页进入演示模式，无需填写手机号。演示中的车辆和订单使用模拟数据。
 
 ---
@@ -120,7 +122,7 @@ IPA 只含构建时的临时签名，没有 Apple 分发签名。请先用自己
 
 ## 常见问题 FAQ
 
-### 1. 后续怎么升级新版？旧版升级 MambaKey v1.9.0 会不会丢数据？
+### 1. 后续怎么升级新版？旧版升级 MambaKey v1.9.1 会不会丢数据？
 
 - **从旧版升级**。打开「我的 → 关于 MambaKey → 更新新版」。本版需要安装完整的新包。安卓可以在应用内下载并核对校验值。iOS 和鸿蒙请在下载页获取对应的包，按上方说明签名安装。
 - **保留原有设置**。请先备份重要记录，再用相同应用标识和签名覆盖安装。更换签名、重装或换机前，可在「我的 → 地图与高级工具 → 偏好设置备份与恢复」导出偏好。偏好备份不能代替完整数据备份。
