@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.5",
-      "versionDate": "2026-12-14T13:50:38Z",
-      "versionDescription": "iOS 保留原有功能，后屏仅在安卓开放。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.5/MambaKey_v1.9.5_iOS_b26121421_unsigned.ipa",
-      "size": 22002032,
+      "version": "1.9.6",
+      "versionDate": "2026-12-14T16:30:21Z",
+      "versionDescription": "修复 Duo 内屏首页遮挡，优化刷新提示和座椅控制。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.6/MambaKey_v1.9.6_iOS_b26121422_unsigned.ipa",
+      "size": 21907247,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.6",
+          "buildVersion": "26121422",
+          "date": "2026-12-14T16:30:21Z",
+          "localizedDescription": "修复 Duo 内屏首页遮挡，优化刷新提示和座椅控制。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.6/MambaKey_v1.9.6_iOS_b26121422_unsigned.ipa",
+          "size": 21907247,
+          "minOSVersion": "17.0",
+          "sha256": "071372fcd6e8a358906916699f92733c804b79d05bd811b9b8e6edb16b89da42"
+        },
         {
           "version": "1.9.5",
           "buildVersion": "26121421",
@@ -125,10 +135,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.5 已发布",
-      "identifier": "mambakey-release-v1.9.5-b26121421",
-      "caption": "iOS 保留原有功能，后屏仅在安卓开放。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
-      "date": "2026-12-14T13:50:38Z",
+      "title": "MambaKey v1.9.6 已发布",
+      "identifier": "mambakey-release-v1.9.6-b26121422",
+      "caption": "修复 Duo 内屏首页遮挡，优化刷新提示和座椅控制。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
+      "date": "2026-12-14T16:30:21Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
