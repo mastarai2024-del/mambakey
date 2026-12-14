@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.4",
-      "versionDate": "2026-12-14T10:35:18Z",
-      "versionDescription": "出行页按车按日显示行车和停车能耗、总耗电量及估算费用。已安装 v1.9.3 可热更新，更早版本请签名安装完整版。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.4/MambaKey_v1.9.4_iOS_b26121410_unsigned.ipa",
-      "size": 21988116,
+      "version": "1.9.5",
+      "versionDate": "2026-12-14T13:50:38Z",
+      "versionDescription": "iOS 保留原有功能，后屏仅在安卓开放。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.5/MambaKey_v1.9.5_iOS_b26121421_unsigned.ipa",
+      "size": 22002032,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.5",
+          "buildVersion": "26121421",
+          "date": "2026-12-14T13:50:38Z",
+          "localizedDescription": "iOS 保留原有功能，后屏仅在安卓开放。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.5/MambaKey_v1.9.5_iOS_b26121421_unsigned.ipa",
+          "size": 22002032,
+          "minOSVersion": "17.0",
+          "sha256": "7226a1dd4e1ff23944024e2b30db548f50d70d257721d803e3cfd68016d429c5"
+        },
         {
           "version": "1.9.4",
           "buildVersion": "26121410",
@@ -115,10 +125,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.4 已发布",
-      "identifier": "mambakey-release-v1.9.4-b26121410",
-      "caption": "出行页按车按日显示行车和停车能耗、总耗电量及估算费用。已安装 v1.9.3 可热更新，更早版本请签名安装完整版。",
-      "date": "2026-12-14T10:35:18Z",
+      "title": "MambaKey v1.9.5 已发布",
+      "identifier": "mambakey-release-v1.9.5-b26121421",
+      "caption": "iOS 保留原有功能，后屏仅在安卓开放。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
+      "date": "2026-12-14T13:50:38Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
