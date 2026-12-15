@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.7",
-      "versionDate": "2026-12-15T10:07:53Z",
-      "versionDescription": "同步更新至 v1.9.7，iOS 保留原有功能。后屏控制仅支持安卓。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.7/MambaKey_v1.9.7_iOS_b26121506_unsigned.ipa",
-      "size": 21991174,
+      "version": "1.9.8",
+      "versionDate": "2026-12-15T16:04:13Z",
+      "versionDescription": "所有车型暂停整车透气和全开，保留一键全关和单窗操作。新增车况自动刷新和停车耗电估算。iOS 旧版请先签名安装 v1.9.8 完整版，再检查热更新。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.8/MambaKey_v1.9.8_iOS_b26121508_unsigned.ipa",
+      "size": 22036614,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.8",
+          "buildVersion": "26121508",
+          "date": "2026-12-15T16:04:13Z",
+          "localizedDescription": "所有车型暂停整车透气和全开，保留一键全关和单窗操作。新增车况自动刷新和停车耗电估算。iOS 旧版请先签名安装 v1.9.8 完整版，再检查热更新。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.8/MambaKey_v1.9.8_iOS_b26121508_unsigned.ipa",
+          "size": 22036614,
+          "minOSVersion": "17.0",
+          "sha256": "6fbd47807a5595e57c74e6014444b27d563e47cf4ef8e8756dd9d04d16d263e3"
+        },
         {
           "version": "1.9.7",
           "buildVersion": "26121506",
@@ -116,16 +126,6 @@
           "size": 21674872,
           "minOSVersion": "17.0",
           "sha256": "7837481128c4d5da9b988a26c3eb5a1e51344d112e646217f872be21cfe842b9"
-        },
-        {
-          "version": "1.8.5",
-          "buildVersion": "26121104",
-          "date": "2026-12-11T19:15:00+08:00",
-          "localizedDescription": "三端个人设置全面持久化与 iOS 私有钥匙串自动恢复、零凭证偏好备份导出/导入、3D 车模多部位改色搭配器、三端混淆加密前端热更新底座与 iOS 自签订阅源。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.5/MambaKey_v1.8.5_iOS_b26121104_unsigned.ipa",
-          "size": 21672934,
-          "minOSVersion": "17.0",
-          "sha256": "1a6e5dd8b448a7728b1a97e306cd8d95d0deb62922d88ceda1b531de13d7a5b7"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.7 已发布",
-      "identifier": "mambakey-release-v1.9.7-b26121506",
-      "caption": "同步更新至 v1.9.7，iOS 保留原有功能。后屏控制仅支持安卓。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
-      "date": "2026-12-15T10:07:53Z",
+      "title": "MambaKey v1.9.8 已发布",
+      "identifier": "mambakey-release-v1.9.8-b26121508",
+      "caption": "所有车型暂停整车透气和全开，保留一键全关和单窗操作。新增车况自动刷新和停车耗电估算。iOS 旧版请先签名安装 v1.9.8 完整版，再检查热更新。",
+      "date": "2026-12-15T16:04:13Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
