@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.13",
-      "versionDate": "2026-12-25T14:08:57Z",
-      "versionDescription": "同步 v1.9.13 版本与热更新配置；本次智韭车联投屏入口仅限安卓完整版，已安装 v1.9.12 的 iOS 设备可直接热更新至 v1.9.13-h1。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.13/MambaKey_v1.9.13_iOS_b26122506_unsigned.ipa",
-      "size": 22034817,
+      "version": "1.9.14",
+      "versionDate": "2026-12-25T14:47:59Z",
+      "versionDescription": "修复桌面控车、空调预约、重新登录和手工补记。请沿用原签名身份重签安装，核对车辆后重新保存预约。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.14/MambaKey_v1.9.14_iOS_b26122508_unsigned.ipa",
+      "size": 22075340,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.14",
+          "buildVersion": "26122508",
+          "date": "2026-12-25T14:47:59Z",
+          "localizedDescription": "修复桌面控车、空调预约、重新登录和手工补记。请沿用原签名身份重签安装，核对车辆后重新保存预约。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.14/MambaKey_v1.9.14_iOS_b26122508_unsigned.ipa",
+          "size": 22075340,
+          "minOSVersion": "17.0",
+          "sha256": "78d16a98fe88bcd883555228f6c3207dcea6e91b4460c1e7027f9291928bd6c6"
+        },
         {
           "version": "1.9.13",
           "buildVersion": "26122506",
@@ -116,16 +126,6 @@
           "size": 22002032,
           "minOSVersion": "17.0",
           "sha256": "7226a1dd4e1ff23944024e2b30db548f50d70d257721d803e3cfd68016d429c5"
-        },
-        {
-          "version": "1.9.4",
-          "buildVersion": "26121410",
-          "date": "2026-12-14T10:35:18Z",
-          "localizedDescription": "出行页按车按日显示行车和停车能耗、总耗电量及估算费用。已安装 v1.9.3 可热更新，更早版本请签名安装完整版。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.4/MambaKey_v1.9.4_iOS_b26121410_unsigned.ipa",
-          "size": 21988116,
-          "minOSVersion": "17.0",
-          "sha256": "9e178c0894f43a4ae57df7f6caceb27ebf8d06ae913931fbd1c67a3f481de7ad"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.13 已发布",
-      "identifier": "mambakey-release-v1.9.13-b26122506",
-      "caption": "同步 v1.9.13 版本与热更新配置；本次智韭车联投屏入口仅限安卓完整版，已安装 v1.9.12 的 iOS 设备可直接热更新至 v1.9.13-h1。",
-      "date": "2026-12-25T14:08:57Z",
+      "title": "MambaKey v1.9.14 已发布",
+      "identifier": "mambakey-release-v1.9.14-b26122508",
+      "caption": "修复桌面控车、空调预约、重新登录和手工补记。请沿用原签名身份重签安装，核对车辆后重新保存预约。",
+      "date": "2026-12-25T14:47:59Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
