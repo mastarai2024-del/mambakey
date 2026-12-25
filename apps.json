@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.14",
-      "versionDate": "2026-12-25T14:47:59Z",
-      "versionDescription": "修复桌面控车、空调预约、重新登录和手工补记。请沿用原签名身份重签安装，核对车辆后重新保存预约。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.14/MambaKey_v1.9.14_iOS_b26122508_unsigned.ipa",
-      "size": 22075340,
+      "version": "1.9.15",
+      "versionDate": "2026-12-25T15:58:55Z",
+      "versionDescription": "修复切车后重复发送、旧车辆列表覆盖当前选择、桌面锁态和预约执行问题。请沿用原应用标识和签名重签。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.15/MambaKey_v1.9.15_iOS_b26122510_unsigned.ipa",
+      "size": 22126779,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.15",
+          "buildVersion": "26122510",
+          "date": "2026-12-25T15:58:55Z",
+          "localizedDescription": "修复切车后重复发送、旧车辆列表覆盖当前选择、桌面锁态和预约执行问题。请沿用原应用标识和签名重签。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.15/MambaKey_v1.9.15_iOS_b26122510_unsigned.ipa",
+          "size": 22126779,
+          "minOSVersion": "17.0",
+          "sha256": "107cdcb92c8d29c20566c5d4f3e7bdc6a4ea2b81d5bf34817ebf7748cf10cbc5"
+        },
         {
           "version": "1.9.14",
           "buildVersion": "26122508",
@@ -116,16 +126,6 @@
           "size": 21907247,
           "minOSVersion": "17.0",
           "sha256": "071372fcd6e8a358906916699f92733c804b79d05bd811b9b8e6edb16b89da42"
-        },
-        {
-          "version": "1.9.5",
-          "buildVersion": "26121421",
-          "date": "2026-12-14T13:50:38Z",
-          "localizedDescription": "iOS 保留原有功能，后屏仅在安卓开放。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.5/MambaKey_v1.9.5_iOS_b26121421_unsigned.ipa",
-          "size": 22002032,
-          "minOSVersion": "17.0",
-          "sha256": "7226a1dd4e1ff23944024e2b30db548f50d70d257721d803e3cfd68016d429c5"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.14 已发布",
-      "identifier": "mambakey-release-v1.9.14-b26122508",
-      "caption": "修复桌面控车、空调预约、重新登录和手工补记。请沿用原签名身份重签安装，核对车辆后重新保存预约。",
-      "date": "2026-12-25T14:47:59Z",
+      "title": "MambaKey v1.9.15 已发布",
+      "identifier": "mambakey-release-v1.9.15-b26122510",
+      "caption": "修复切车后重复发送、旧车辆列表覆盖当前选择、桌面锁态和预约执行问题。请沿用原应用标识和签名重签。",
+      "date": "2026-12-25T15:58:55Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
