@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.9",
-      "versionDate": "2026-12-19T02:15:00Z",
-      "versionDescription": "修复桌面小组件尾门开关方向与车牌副标题摘要显示，修复早到控车回执漏记与蓝牙队列卡顿，完善空调辅控与全天零行程停车耗电；加强蓝牙通信加密校验、本机 30 秒隐私剪贴板、地图密钥加密存储与日志脱敏。iOS 旧版请先签名安装 v1.9.9 完整版，再检查热更新 v1.9.9-h1。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.9/MambaKey_v1.9.9_iOS_b26121901_unsigned.ipa",
-      "size": 22073623,
+      "version": "1.9.10",
+      "versionDate": "2026-12-25T09:26:18Z",
+      "versionDescription": "修复车况刷新同步中卡死、切前台多车重复拉取与实时通道断链问题，同步升级三端刷新体验。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.10/MambaKey_v1.9.10_iOS_b26122501_unsigned.ipa",
+      "size": 21988618,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.10",
+          "buildVersion": "26122501",
+          "date": "2026-12-25T09:26:18Z",
+          "localizedDescription": "修复车况刷新同步中卡死、切前台多车重复拉取与实时通道断链问题，同步升级三端刷新体验。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.10/MambaKey_v1.9.10_iOS_b26122501_unsigned.ipa",
+          "size": 21988618,
+          "minOSVersion": "17.0",
+          "sha256": "a191ff373c3adefef2bd8aed70786f669b9ebbd9da64e8b818152f96b33a6411"
+        },
         {
           "version": "1.9.9",
           "buildVersion": "26121901",
@@ -116,16 +126,6 @@
           "size": 21877566,
           "minOSVersion": "17.0",
           "sha256": "9bff058a465c197f9f4698aeb426696c48c61a77ad4f5ffead252acb2fec62fe"
-        },
-        {
-          "version": "1.8.7",
-          "buildVersion": "26121220",
-          "date": "2026-12-12T08:38:00Z",
-          "localizedDescription": "新版控车首页支持滑动调温和车模改色对比，改进了找桩、充电账本、行程与折叠屏布局。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.8.7/MambaKey_v1.8.7_iOS_b26121220_unsigned.ipa",
-          "size": 21767803,
-          "minOSVersion": "17.0",
-          "sha256": "0ae0918ec1d837cd592159bef6b8c29d5e472b3e2865e2ddf17415e20b2dd59e"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.9 已发布",
-      "identifier": "mambakey-release-v1.9.9-b26121901",
-      "caption": "修复桌面小组件尾门开关方向与车牌副标题摘要显示，修复早到控车回执漏记与蓝牙队列卡顿，完善空调辅控与全天零行程停车耗电；加强蓝牙通信加密校验、本机 30 秒隐私剪贴板、地图密钥加密存储与日志脱敏。iOS 旧版请先签名安装 v1.9.9 完整版，再检查热更新 v1.9.9-h1。",
-      "date": "2026-12-19T02:15:00Z",
+      "title": "MambaKey v1.9.10 已发布",
+      "identifier": "mambakey-release-v1.9.10-b26122501",
+      "caption": "修复车况刷新同步中卡死、切前台多车重复拉取与实时通道断链问题，同步升级三端刷新体验。",
+      "date": "2026-12-25T09:26:18Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
