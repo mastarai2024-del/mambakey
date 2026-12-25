@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.11",
-      "versionDate": "2026-12-25T12:36:01Z",
-      "versionDescription": "安卓后屏新增马里奥管道与马里奥金币两款动图预设，同步发布三端 v1.9.11 完整版与热更新。iOS 已装 v1.9.9/v1.9.10 可在关于页直接热更新，更早版本请先重签安装本版完整 IPA。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.11/MambaKey_v1.9.11_iOS_b26122503_unsigned.ipa",
-      "size": 22034008,
+      "version": "1.9.12",
+      "versionDate": "2026-12-25T13:11:30Z",
+      "versionDescription": "修复首次刷新先失败、再点即成功问题：增强幂等查询断链重试与新连接重签、V5 瞬态容错与 5 轮唤醒续期，并支持失败后立即重试。三端旧版须先安装 v1.9.12 完整版，再检查并获取热更新 v1.9.12-h1。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.12/MambaKey_v1.9.12_iOS_b26122504_unsigned.ipa",
+      "size": 22020298,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.12",
+          "buildVersion": "26122504",
+          "date": "2026-12-25T13:11:30Z",
+          "localizedDescription": "修复首次刷新先失败、再点即成功问题：增强幂等查询断链重试与新连接重签、V5 瞬态容错与 5 轮唤醒续期，并支持失败后立即重试。三端旧版须先安装 v1.9.12 完整版，再检查并获取热更新 v1.9.12-h1。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.12/MambaKey_v1.9.12_iOS_b26122504_unsigned.ipa",
+          "size": 22020298,
+          "minOSVersion": "17.0",
+          "sha256": "a72f773b53b1ef8c0b4d71a1650b5428ff43ce7621bef36241d3edaf2fa21ce9"
+        },
         {
           "version": "1.9.11",
           "buildVersion": "26122503",
@@ -116,16 +126,6 @@
           "size": 21948314,
           "minOSVersion": "17.0",
           "sha256": "5138027f9df77182aa34fa387b13650b2b040d17a2a5c202ed9e87dd3445c0c6"
-        },
-        {
-          "version": "1.9.1",
-          "buildVersion": "26121301",
-          "date": "2026-12-13T02:35:23Z",
-          "localizedDescription": "纯电与增程切车后按当前车显示续航，找桩筛选按站点数据调整，桌面卡片支持跟随主题。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.1/MambaKey_v1.9.1_iOS_b26121301_unsigned.ipa",
-          "size": 21921778,
-          "minOSVersion": "17.0",
-          "sha256": "c17c37c8be4ba6e0ae92d8ad6e1e1f385eebd8586aeae303fe54345c8335514a"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.11 已发布",
-      "identifier": "mambakey-release-v1.9.11-b26122503",
-      "caption": "安卓后屏新增马里奥管道与马里奥金币两款动图预设，同步发布三端 v1.9.11 完整版与热更新。iOS 已装 v1.9.9/v1.9.10 可在关于页直接热更新，更早版本请先重签安装本版完整 IPA。",
-      "date": "2026-12-25T12:36:01Z",
+      "title": "MambaKey v1.9.12 已发布",
+      "identifier": "mambakey-release-v1.9.12-b26122504",
+      "caption": "修复首次刷新先失败、再点即成功问题：增强幂等查询断链重试与新连接重签、V5 瞬态容错与 5 轮唤醒续期，并支持失败后立即重试。三端旧版须先安装 v1.9.12 完整版，再检查并获取热更新 v1.9.12-h1。",
+      "date": "2026-12-25T13:11:30Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
