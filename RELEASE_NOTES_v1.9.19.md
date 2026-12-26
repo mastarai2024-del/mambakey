@@ -1,10 +1,12 @@
 # MambaKey v1.9.19 · 修复停车耗电漏记，找桩地图下直接看全部站点
 
-**停车后**，在「行程」刷新车况。拿到有效读数后，应用会记下起点。下次收到新的停车电量时，若里程未变、期间没有行驶或充电，就能按电量变化估算停车耗电。车辆休眠后补到的有效读数也可以用。两次读数最多相隔 24 小时。
+**停车后**，在「行程」刷新车况。拿到有效读数后，应用会记下起点。下次收到新的停车电量时，若里程未变、期间没有行驶或充电，就能按电量变化估算停车耗电。车辆休眠后补到的有效读数也可以用。两次读数最多相隔 24 小时。连续刷新得到的短间隔读数会合并显示。
 
 **读数还没到时**，卡片会说明正在等什么。只有行车记录时，先显示行车耗电和费用。缺电池容量时可以先看电量下降了几个百分点，点「设置电池容量」即可补齐。缺少零点读数时，跨夜掉电单独列出。
 
-**找桩时往下滑**，就能在地图下方看到所有匹配的站点。点地图编号看对应站点，点站名展开详情。想回到地图，再点一次已选的「全部站点」或「智己合作站」。站点密集时可以放大地图看更多编号。
+**找桩时往下滑**，就能在地图下方看到所有匹配的站点。点地图编号看对应站点，点站名展开详情。想回到地图，再点一次已选的「全部站点」或「智己合作站」。站点密集时可以放大地图看更多编号。搜索后能看到当前关键词，没空枪的站点会标明「无空闲」。
+
+**查看费用时**，行程明细标明只算行驶，日汇总里可以看到停车耗电。充电账本按日期排列，同一天的多笔充电合成一根趋势柱。演示模式下切换深浅色后，重新打开应用会保留选择。
 
 ## 如何升级到 v1.9.19
 
@@ -20,14 +22,14 @@
 
 ## 下载完整版
 
-[安卓 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_b26122701.apk) · [iOS 未签名 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122701_unsigned.ipa) · [鸿蒙未签名 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_HarmonyOS_PuraX_b26122701_unsigned.hap)
+[安卓 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_b26122702.apk) · [iOS 未签名 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122702_unsigned.ipa) · [鸿蒙未签名 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_HarmonyOS_PuraX_b26122702_unsigned.hap)
 
 ## 文件校验值（SHA-256）
 
 ```text
-dab430bdcb108c2ae2f3f9a56cd4ff2893cc846cbcf70014798a0a9e13ac4217  MambaKey_v1.9.19_b26122701.apk
-1fbfc500fdefd0982e9c16a25c9e1c92a76eb21f6fa5cae53795069333bd2204  MambaKey_v1.9.19_iOS_b26122701_unsigned.ipa
-e828779e160dea4fd9b9de6cba1d2f3367116cf634f5d7ad90e0978524cc21d3  MambaKey_v1.9.19_HarmonyOS_PuraX_b26122701_unsigned.hap
-15aafbffb80dc24ed04d42ea50ea367ae3b623fed222c9a81b8e7c1e280fe838  web-bundle.mkota
-3fb6ebde26442748b8809a097a9c8561d60ee8f03a74b120bd94d57470c86961  web-ota-manifest.json
+e35ef6c5276e3ee21feea11c117a72984368c4ee5f0d69d724622288e152e2c2  MambaKey_v1.9.19_b26122702.apk
+5d2b0e236c0455f39735d303de355e150f5d7150655a36bea2c70d4fa2bbf02f  MambaKey_v1.9.19_iOS_b26122702_unsigned.ipa
+403e303fa279d2efd1ca392eadf09283231e20eec8dfba8526ed2191dd7c180b  MambaKey_v1.9.19_HarmonyOS_PuraX_b26122702_unsigned.hap
+8fcaa0e775311fc28e10ee6de88cdc275725416a8975704600fa05e9c5f3fef8  web-bundle.mkota
+bbc6f8558c1f74145f0f7aacc622d50df1a14bc9340480996c0a6c4f666ab325  web-ota-manifest.json
 ```

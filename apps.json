@@ -21,21 +21,21 @@
       "tintColor": "#111315",
       "category": "utilities",
       "version": "1.9.19",
-      "versionDate": "2026-12-26T16:33:53Z",
-      "versionDescription": "行程页支持停车后补到的电量读数，缺少读数时单列行车耗电和费用。找桩地图下直接显示所有匹配站点。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122701_unsigned.ipa",
-      "size": 22695114,
+      "versionDate": "2026-12-26T17:23:43Z",
+      "versionDescription": "停车时晚到的电量也能计入，连续刷新的读数合并显示。找桩地图下直接看全部匹配站点，没空枪的站点会标明「无空闲」。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122702_unsigned.ipa",
+      "size": 22686466,
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "1.9.19",
-          "buildVersion": "26122701",
-          "date": "2026-12-26T16:33:53Z",
-          "localizedDescription": "行程页支持停车后补到的电量读数，缺少读数时单列行车耗电和费用。找桩地图下直接显示所有匹配站点。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122701_unsigned.ipa",
-          "size": 22695114,
+          "buildVersion": "26122702",
+          "date": "2026-12-26T17:23:43Z",
+          "localizedDescription": "停车时晚到的电量也能计入，连续刷新的读数合并显示。找桩地图下直接看全部匹配站点，没空枪的站点会标明「无空闲」。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122702_unsigned.ipa",
+          "size": 22686466,
           "minOSVersion": "17.0",
-          "sha256": "1fbfc500fdefd0982e9c16a25c9e1c92a76eb21f6fa5cae53795069333bd2204"
+          "sha256": "5d2b0e236c0455f39735d303de355e150f5d7150655a36bea2c70d4fa2bbf02f"
         },
         {
           "version": "1.9.18",
@@ -146,9 +146,9 @@
   "news": [
     {
       "title": "MambaKey v1.9.19 已发布",
-      "identifier": "mambakey-release-v1.9.19-b26122701",
-      "caption": "行程页支持停车后补到的电量读数，缺少读数时单列行车耗电和费用。找桩地图下直接显示所有匹配站点。",
-      "date": "2026-12-26T16:33:53Z",
+      "identifier": "mambakey-release-v1.9.19-b26122702",
+      "caption": "停车时晚到的电量也能计入，连续刷新的读数合并显示。找桩地图下直接看全部匹配站点，没空枪的站点会标明「无空闲」。",
+      "date": "2026-12-26T17:23:43Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
