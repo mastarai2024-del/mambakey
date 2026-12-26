@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.15",
-      "versionDate": "2026-12-25T15:58:55Z",
-      "versionDescription": "修复切车后重复发送、旧车辆列表覆盖当前选择、桌面锁态和预约执行问题。请沿用原应用标识和签名重签。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.15/MambaKey_v1.9.15_iOS_b26122510_unsigned.ipa",
-      "size": 22126779,
+      "version": "1.9.16",
+      "versionDate": "2026-12-25T23:21:30Z",
+      "versionDescription": "泊影首页新增七种车模视角和弧形调温，适配 Duo 内外屏。签到与停充结果核对有变，请先安装完整版。请沿用原应用标识和签名重签。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.16/MambaKey_v1.9.16_iOS_b26122601_unsigned.ipa",
+      "size": 22654065,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.16",
+          "buildVersion": "26122601",
+          "date": "2026-12-25T23:21:30Z",
+          "localizedDescription": "泊影首页新增七种车模视角和弧形调温，适配 Duo 内外屏。签到与停充结果核对有变，请先安装完整版。请沿用原应用标识和签名重签。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.16/MambaKey_v1.9.16_iOS_b26122601_unsigned.ipa",
+          "size": 22654065,
+          "minOSVersion": "17.0",
+          "sha256": "068bd05b840afdb5c36f9641bc64745dfb2e280cde0c6cd70628865cd5dae447"
+        },
         {
           "version": "1.9.15",
           "buildVersion": "26122510",
@@ -116,16 +126,6 @@
           "size": 21991174,
           "minOSVersion": "17.0",
           "sha256": "8cd5e618ad591f7ac47eb6250ea53ee1021ddc73dce8de8355737721ef6acd7e"
-        },
-        {
-          "version": "1.9.6",
-          "buildVersion": "26121422",
-          "date": "2026-12-14T16:30:21Z",
-          "localizedDescription": "修复 Duo 内屏首页遮挡，优化刷新提示和座椅控制。已安装 v1.9.3 或更新的完整版可热更新，更早版本请先签名安装本版完整版。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.6/MambaKey_v1.9.6_iOS_b26121422_unsigned.ipa",
-          "size": 21907247,
-          "minOSVersion": "17.0",
-          "sha256": "071372fcd6e8a358906916699f92733c804b79d05bd811b9b8e6edb16b89da42"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.15 已发布",
-      "identifier": "mambakey-release-v1.9.15-b26122510",
-      "caption": "修复切车后重复发送、旧车辆列表覆盖当前选择、桌面锁态和预约执行问题。请沿用原应用标识和签名重签。",
-      "date": "2026-12-25T15:58:55Z",
+      "title": "MambaKey v1.9.16 已发布",
+      "identifier": "mambakey-release-v1.9.16-b26122601",
+      "caption": "泊影首页新增七种车模视角和弧形调温，适配 Duo 内外屏。签到与停充结果核对有变，请先安装完整版。请沿用原应用标识和签名重签。",
+      "date": "2026-12-25T23:21:30Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
