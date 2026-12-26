@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.18",
-      "versionDate": "2026-12-26T13:56:32Z",
-      "versionDescription": "行程、充电和我的改版。修复停车后挡位显示滞后，改进找桩、充电补记和检查更新。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.18/MambaKey_v1.9.18_iOS_b26122606_unsigned.ipa",
-      "size": 22686247,
+      "version": "1.9.19",
+      "versionDate": "2026-12-26T16:33:53Z",
+      "versionDescription": "行程页支持停车后补到的电量读数，缺少读数时单列行车耗电和费用。找桩地图下直接显示所有匹配站点。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122701_unsigned.ipa",
+      "size": 22695114,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.19",
+          "buildVersion": "26122701",
+          "date": "2026-12-26T16:33:53Z",
+          "localizedDescription": "行程页支持停车后补到的电量读数，缺少读数时单列行车耗电和费用。找桩地图下直接显示所有匹配站点。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122701_unsigned.ipa",
+          "size": 22695114,
+          "minOSVersion": "17.0",
+          "sha256": "1fbfc500fdefd0982e9c16a25c9e1c92a76eb21f6fa5cae53795069333bd2204"
+        },
         {
           "version": "1.9.18",
           "buildVersion": "26122606",
@@ -116,16 +126,6 @@
           "size": 21988618,
           "minOSVersion": "17.0",
           "sha256": "a191ff373c3adefef2bd8aed70786f669b9ebbd9da64e8b818152f96b33a6411"
-        },
-        {
-          "version": "1.9.9",
-          "buildVersion": "26121901",
-          "date": "2026-12-19T02:15:00Z",
-          "localizedDescription": "修复桌面小组件尾门开关方向与车牌副标题摘要显示，修复早到控车回执漏记与蓝牙队列卡顿，完善空调辅控与全天零行程停车耗电；加强蓝牙通信加密校验、本机 30 秒隐私剪贴板、地图密钥加密存储与日志脱敏。iOS 旧版请先签名安装 v1.9.9 完整版，再检查热更新 v1.9.9-h1。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.9/MambaKey_v1.9.9_iOS_b26121901_unsigned.ipa",
-          "size": 22073623,
-          "minOSVersion": "17.0",
-          "sha256": "ed6820f91d29f278cd4f2d3352beaa39948e9465bb792a0f3d79d5473cdac3b5"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.18 已发布",
-      "identifier": "mambakey-release-v1.9.18-b26122606",
-      "caption": "行程、充电和我的改版。修复停车后挡位显示滞后，改进找桩、充电补记和检查更新。",
-      "date": "2026-12-26T13:56:32Z",
+      "title": "MambaKey v1.9.19 已发布",
+      "identifier": "mambakey-release-v1.9.19-b26122701",
+      "caption": "行程页支持停车后补到的电量读数，缺少读数时单列行车耗电和费用。找桩地图下直接显示所有匹配站点。",
+      "date": "2026-12-26T16:33:53Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
