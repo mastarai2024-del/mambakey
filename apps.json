@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.17",
-      "versionDate": "2026-12-26T07:56:03Z",
-      "versionDescription": "修复寻车导航可能沿用旧位置的问题。选择地图时，如果切换了车辆或账号，或车辆位置有变化，请按提示重新选择。iPhone Duo 外屏上，地图的居中按钮与车名分开显示。后台检查更新时，登录页不再跳回顶部。编辑快捷控车时，操作提示不再遮住移除按钮。已安装 v1.9.16 可直接热更新。更早版本请下载完整版，沿用原应用标识和签名身份重签。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.17/MambaKey_v1.9.17_iOS_b26122603_unsigned.ipa",
-      "size": 22622704,
+      "version": "1.9.18",
+      "versionDate": "2026-12-26T13:56:32Z",
+      "versionDescription": "行程、充电和我的改版。修复停车后挡位显示滞后，改进找桩、充电补记和检查更新。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.18/MambaKey_v1.9.18_iOS_b26122606_unsigned.ipa",
+      "size": 22686247,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.18",
+          "buildVersion": "26122606",
+          "date": "2026-12-26T13:56:32Z",
+          "localizedDescription": "行程、充电和我的改版。修复停车后挡位显示滞后，改进找桩、充电补记和检查更新。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.18/MambaKey_v1.9.18_iOS_b26122606_unsigned.ipa",
+          "size": 22686247,
+          "minOSVersion": "17.0",
+          "sha256": "68ce596d63186d01d8772019097467154d6e9b37c17f0d403ed0d3c0c544a282"
+        },
         {
           "version": "1.9.17",
           "buildVersion": "26122603",
@@ -116,16 +126,6 @@
           "size": 22073623,
           "minOSVersion": "17.0",
           "sha256": "ed6820f91d29f278cd4f2d3352beaa39948e9465bb792a0f3d79d5473cdac3b5"
-        },
-        {
-          "version": "1.9.8",
-          "buildVersion": "26121508",
-          "date": "2026-12-15T16:04:13Z",
-          "localizedDescription": "所有车型暂停整车透气和全开，保留一键全关和单窗操作。新增车况自动刷新和停车耗电估算。iOS 旧版请先签名安装 v1.9.8 完整版，再检查热更新。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.8/MambaKey_v1.9.8_iOS_b26121508_unsigned.ipa",
-          "size": 22036614,
-          "minOSVersion": "17.0",
-          "sha256": "6fbd47807a5595e57c74e6014444b27d563e47cf4ef8e8756dd9d04d16d263e3"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.17 已发布",
-      "identifier": "mambakey-release-v1.9.17-b26122603",
-      "caption": "修复寻车导航可能沿用旧位置的问题。选择地图时，如果切换了车辆或账号，或车辆位置有变化，请按提示重新选择。iPhone Duo 外屏上，地图的居中按钮与车名分开显示。后台检查更新时，登录页不再跳回顶部。编辑快捷控车时，操作提示不再遮住移除按钮。已安装 v1.9.16 可直接热更新。",
-      "date": "2026-12-26T07:56:03Z",
+      "title": "MambaKey v1.9.18 已发布",
+      "identifier": "mambakey-release-v1.9.18-b26122606",
+      "caption": "行程、充电和我的改版。修复停车后挡位显示滞后，改进找桩、充电补记和检查更新。",
+      "date": "2026-12-26T13:56:32Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
