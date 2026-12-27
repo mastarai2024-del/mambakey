@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.20",
-      "versionDate": "2026-12-27T11:58:28Z",
-      "versionDescription": "请沿用原标识重签安装本版，再在应用内检查更新。行程页可查看锁车到首次解锁的耗电估算、两次电量和读数来源。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.20/MambaKey_v1.9.20_iOS_b26122704_unsigned.ipa",
-      "size": 22711274,
+      "version": "1.9.21",
+      "versionDate": "2026-12-27T17:28:00Z",
+      "versionDescription": "空调面板可直接调温和定时，座椅与预约单独打开。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122802_unsigned.ipa",
+      "size": 22697348,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.21",
+          "buildVersion": "26122802",
+          "date": "2026-12-27T17:28:00Z",
+          "localizedDescription": "空调面板可直接调温和定时，座椅与预约单独打开。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122802_unsigned.ipa",
+          "size": 22697348,
+          "minOSVersion": "17.0",
+          "sha256": "1d4ecf42301a9fd8eddf78b1133cb967c1aa80f8bd92c19f8cc1fcfed05976f0"
+        },
         {
           "version": "1.9.20",
           "buildVersion": "26122704",
@@ -116,16 +126,6 @@
           "size": 22020298,
           "minOSVersion": "17.0",
           "sha256": "a72f773b53b1ef8c0b4d71a1650b5428ff43ce7621bef36241d3edaf2fa21ce9"
-        },
-        {
-          "version": "1.9.11",
-          "buildVersion": "26122503",
-          "date": "2026-12-25T12:36:01Z",
-          "localizedDescription": "安卓后屏新增马里奥管道与马里奥金币两款动图预设，同步发布三端 v1.9.11 完整版与热更新。iOS 已装 v1.9.9/v1.9.10 可在关于页直接热更新，更早版本请先重签安装本版完整 IPA。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.11/MambaKey_v1.9.11_iOS_b26122503_unsigned.ipa",
-          "size": 22034008,
-          "minOSVersion": "17.0",
-          "sha256": "d8527d4a4ffb4339f4e50df40e32bc0d93a10f93583153d4771285ec1ae049dd"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.20 已发布",
-      "identifier": "mambakey-release-v1.9.20-b26122704",
-      "caption": "请沿用原标识重签安装本版，再在应用内检查更新。行程页可查看锁车到首次解锁的耗电估算、两次电量和读数来源。",
-      "date": "2026-12-27T11:58:28Z",
+      "title": "MambaKey v1.9.21 已发布",
+      "identifier": "mambakey-release-v1.9.21-b26122802",
+      "caption": "空调面板可直接调温和定时，座椅与预约单独打开。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
+      "date": "2026-12-27T17:28:00Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
