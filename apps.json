@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.19",
-      "versionDate": "2026-12-26T17:23:43Z",
-      "versionDescription": "停车时晚到的电量也能计入，连续刷新的读数合并显示。找桩地图下直接看全部匹配站点，没空枪的站点会标明「无空闲」。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.19/MambaKey_v1.9.19_iOS_b26122702_unsigned.ipa",
-      "size": 22686466,
+      "version": "1.9.20",
+      "versionDate": "2026-12-27T11:58:28Z",
+      "versionDescription": "请沿用原标识重签安装本版，再在应用内检查更新。行程页可查看锁车到首次解锁的耗电估算、两次电量和读数来源。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.20/MambaKey_v1.9.20_iOS_b26122704_unsigned.ipa",
+      "size": 22711274,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.20",
+          "buildVersion": "26122704",
+          "date": "2026-12-27T11:58:28Z",
+          "localizedDescription": "请沿用原标识重签安装本版，再在应用内检查更新。行程页可查看锁车到首次解锁的耗电估算、两次电量和读数来源。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.20/MambaKey_v1.9.20_iOS_b26122704_unsigned.ipa",
+          "size": 22711274,
+          "minOSVersion": "17.0",
+          "sha256": "3433a87e03f100f85fc35cc8b9fad66e9c93504c89ed599f8fa7396e56aff3ee"
+        },
         {
           "version": "1.9.19",
           "buildVersion": "26122702",
@@ -116,16 +126,6 @@
           "size": 22034008,
           "minOSVersion": "17.0",
           "sha256": "d8527d4a4ffb4339f4e50df40e32bc0d93a10f93583153d4771285ec1ae049dd"
-        },
-        {
-          "version": "1.9.10",
-          "buildVersion": "26122501",
-          "date": "2026-12-25T09:26:18Z",
-          "localizedDescription": "修复车况刷新同步中卡死、切前台多车重复拉取与实时通道断链问题，同步升级三端刷新体验。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.10/MambaKey_v1.9.10_iOS_b26122501_unsigned.ipa",
-          "size": 21988618,
-          "minOSVersion": "17.0",
-          "sha256": "a191ff373c3adefef2bd8aed70786f669b9ebbd9da64e8b818152f96b33a6411"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.19 已发布",
-      "identifier": "mambakey-release-v1.9.19-b26122702",
-      "caption": "停车时晚到的电量也能计入，连续刷新的读数合并显示。找桩地图下直接看全部匹配站点，没空枪的站点会标明「无空闲」。",
-      "date": "2026-12-26T17:23:43Z",
+      "title": "MambaKey v1.9.20 已发布",
+      "identifier": "mambakey-release-v1.9.20-b26122704",
+      "caption": "请沿用原标识重签安装本版，再在应用内检查更新。行程页可查看锁车到首次解锁的耗电估算、两次电量和读数来源。",
+      "date": "2026-12-27T11:58:28Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
