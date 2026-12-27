@@ -21,21 +21,21 @@
       "tintColor": "#111315",
       "category": "utilities",
       "version": "1.9.21",
-      "versionDate": "2026-12-27T17:28:00Z",
+      "versionDate": "2026-12-27T18:37:59Z",
       "versionDescription": "空调面板可直接调温和定时，座椅与预约单独打开。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122802_unsigned.ipa",
-      "size": 22697348,
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122804_unsigned.ipa",
+      "size": 22658964,
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "1.9.21",
-          "buildVersion": "26122802",
-          "date": "2026-12-27T17:28:00Z",
+          "buildVersion": "26122804",
+          "date": "2026-12-27T18:37:59Z",
           "localizedDescription": "空调面板可直接调温和定时，座椅与预约单独打开。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122802_unsigned.ipa",
-          "size": 22697348,
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122804_unsigned.ipa",
+          "size": 22658964,
           "minOSVersion": "17.0",
-          "sha256": "1d4ecf42301a9fd8eddf78b1133cb967c1aa80f8bd92c19f8cc1fcfed05976f0"
+          "sha256": "2df5f411690fbde4e81668833f9fb2ad64aea29a6821a6fabf2decc271a9052c"
         },
         {
           "version": "1.9.20",
@@ -146,9 +146,9 @@
   "news": [
     {
       "title": "MambaKey v1.9.21 已发布",
-      "identifier": "mambakey-release-v1.9.21-b26122802",
+      "identifier": "mambakey-release-v1.9.21-b26122804",
       "caption": "空调面板可直接调温和定时，座椅与预约单独打开。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-      "date": "2026-12-27T17:28:00Z",
+      "date": "2026-12-27T18:37:59Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
