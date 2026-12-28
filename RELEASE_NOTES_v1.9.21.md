@@ -2,6 +2,8 @@
 
 点首页的温度打开「空调与座舱」。车内外温度、设定温度和空调状态放在一起。拖动刻度调温，点时长按钮设置运行时间。座椅加热、通风和两组预约各有入口，调整后可以回到空调面板。即使关闭空调，首页「全车座椅」也能看到还有几席在加热或通风。
 
+保存或切换预约后，首页立即显示已开启的预约中最早的时间。关闭全部预约，首页就不再显示时间。
+
 把哨兵放进快捷栏后，下方的「车辆与安全」就不再重复显示开关。把它移出快捷栏，开关会回到列表里。离车自动开启哨兵的设置保持不变。
 
 首页去掉了快捷栏下方的两条分隔线。快捷键超过四个时，左右滑动就能看到其余按键。车况与胎压仍可从车模旁或「车辆与安全」打开。
@@ -22,14 +24,14 @@
 
 ## 下载完整版
 
-[安卓 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_b26122804.apk) · [iOS 未签名 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122804_unsigned.ipa) · [鸿蒙未签名 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_HarmonyOS_PuraX_b26122804_unsigned.hap)
+[安卓 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_b26122805.apk) · [iOS 未签名 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122805_unsigned.ipa) · [鸿蒙未签名 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_HarmonyOS_PuraX_b26122805_unsigned.hap)
 
 ## 文件校验值（SHA-256）
 
 ```text
-54b76166f9e8e5536fe448886f2bdb632c530460cb4203734960afec49ac149d  MambaKey_v1.9.21_b26122804.apk
-2df5f411690fbde4e81668833f9fb2ad64aea29a6821a6fabf2decc271a9052c  MambaKey_v1.9.21_iOS_b26122804_unsigned.ipa
-70033dbf0fbd7db38eec5826cb323ec7037b9229df58611e9f431764486afcd6  MambaKey_v1.9.21_HarmonyOS_PuraX_b26122804_unsigned.hap
-7fd57c662d616691c0d34fe1dd446cb524d86db02705d3b8acd10d92d46e2fd8  web-bundle.mkota
-7c99a9f8417d65fee34e3dc39baa9897175e7fff3cdc8535963c54837c825096  web-ota-manifest.json
+0ee2d267fae2504f0d956de3561f41a395876553ed17e0ff7c3833c57b114c58  MambaKey_v1.9.21_b26122805.apk
+6ea09f55ad5b3ac10aabd639b4a795764d09991790db635d8dd1b03aa63955b1  MambaKey_v1.9.21_iOS_b26122805_unsigned.ipa
+3b64ac97788423f99e854720b4b764645fb99bd36bee15da43194e02b1c6228c  MambaKey_v1.9.21_HarmonyOS_PuraX_b26122805_unsigned.hap
+12df7ca5b1fd7ddba8442e476eb9da948d8c53c3747fbfa886dcdc9891ff7046  web-bundle.mkota
+9730f5fc86b2b1494d58f0eb39e904d2e47a78ee186a29a93fd3c582efb62270  web-ota-manifest.json
 ```
