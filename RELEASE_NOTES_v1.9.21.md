@@ -10,11 +10,11 @@
 
 ## 如何升级到 v1.9.21
 
-**已安装 v1.9.20 正式完整版的车友可直接热更新**，包括已更新到 v1.9.20-h1 的用户。打开「我的 → 应用与设置 → 关于 MambaKey」，按提示更新即可。iOS 和鸿蒙无需为这次热更新重新签名。已安装 v1.9.21 完整版的用户无需再更新一次。
+**安卓旧版请先覆盖安装 v1.9.21 完整版**，包括已更新到 v1.9.20-h1 的用户。打开「我的 → 应用与设置 → 关于 MambaKey」，按提示下载并安装。保留原应用和数据，安装前请备份重要记录。
 
-安卓完整版还更新了启动底色。调整系统显示大小前，请先保存正在编辑的内容，调整后页面会重新打开。如果同时更改屏幕分辨率后画面显示不全，请重新启动应用。
+安卓同时调整屏幕分辨率和显示大小时，页面可能只显示一部分。这次修复需要更新安卓安装包，热更新无法替换这部分代码。调整显示大小前请先保存正在编辑的内容，调整后页面会重新打开。
 
-**v1.9.19 及更早版本、构建号 26122703 的测试版请先安装 v1.9.21 完整版。** 三端热更新要求原生构建号至少为 26122704。更早的安装包缺少保存锁车、解锁电量的能力。升级前请备份重要记录，保留原应用并覆盖安装。
+**iOS 和鸿蒙已安装 v1.9.20 正式完整版的用户可直接热更新**，无需重新签名。更早版本请先安装 v1.9.21 完整版，按下方说明自行签名。三端安装本次完整版后都无需再更新一次。
 
 ### 安装完整版
 
@@ -24,14 +24,14 @@
 
 ## 下载完整版
 
-[安卓 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_b26122805.apk) · [iOS 未签名 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122805_unsigned.ipa) · [鸿蒙未签名 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_HarmonyOS_PuraX_b26122805_unsigned.hap)
+[安卓 APK](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_b26122806.apk) · [iOS 未签名 IPA](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122806_unsigned.ipa) · [鸿蒙未签名 HAP](https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_HarmonyOS_PuraX_b26122806_unsigned.hap)
 
 ## 文件校验值（SHA-256）
 
 ```text
-0ee2d267fae2504f0d956de3561f41a395876553ed17e0ff7c3833c57b114c58  MambaKey_v1.9.21_b26122805.apk
-6ea09f55ad5b3ac10aabd639b4a795764d09991790db635d8dd1b03aa63955b1  MambaKey_v1.9.21_iOS_b26122805_unsigned.ipa
-3b64ac97788423f99e854720b4b764645fb99bd36bee15da43194e02b1c6228c  MambaKey_v1.9.21_HarmonyOS_PuraX_b26122805_unsigned.hap
-12df7ca5b1fd7ddba8442e476eb9da948d8c53c3747fbfa886dcdc9891ff7046  web-bundle.mkota
-9730f5fc86b2b1494d58f0eb39e904d2e47a78ee186a29a93fd3c582efb62270  web-ota-manifest.json
+b85ea22096ef606f961fa1ebcb586328cb66c922b7646e45df60c91c69369c2a  MambaKey_v1.9.21_b26122806.apk
+199346225cb7283822124ca180d51efbb3faf56f5a95c451ce6c5b143e4f5f12  MambaKey_v1.9.21_iOS_b26122806_unsigned.ipa
+286bd227510b3e730c50596c291bb6a6eeb99d849588cbd16f379f9c2eb5fdfa  MambaKey_v1.9.21_HarmonyOS_PuraX_b26122806_unsigned.hap
+c2a6a47043f0c8367e03d4c02d0c241851695bd96a1f0934983c6e6ae2934c82  web-bundle.mkota
+cfba564b478270b0c19fd288cedd77e4c74733752650f1987f4bafed549deb32  web-ota-manifest.json
 ```

@@ -21,21 +21,21 @@
       "tintColor": "#111315",
       "category": "utilities",
       "version": "1.9.21",
-      "versionDate": "2026-12-28T00:01:18Z",
+      "versionDate": "2026-12-28T01:25:31Z",
       "versionDescription": "空调面板可直接调温和定时，首页同步显示预约时间和正在使用的座椅数。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122805_unsigned.ipa",
-      "size": 22662512,
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122806_unsigned.ipa",
+      "size": 22719187,
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "1.9.21",
-          "buildVersion": "26122805",
-          "date": "2026-12-28T00:01:18Z",
+          "buildVersion": "26122806",
+          "date": "2026-12-28T01:25:31Z",
           "localizedDescription": "空调面板可直接调温和定时，首页同步显示预约时间和正在使用的座椅数。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122805_unsigned.ipa",
-          "size": 22662512,
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122806_unsigned.ipa",
+          "size": 22719187,
           "minOSVersion": "17.0",
-          "sha256": "6ea09f55ad5b3ac10aabd639b4a795764d09991790db635d8dd1b03aa63955b1"
+          "sha256": "199346225cb7283822124ca180d51efbb3faf56f5a95c451ce6c5b143e4f5f12"
         },
         {
           "version": "1.9.20",
@@ -146,9 +146,9 @@
   "news": [
     {
       "title": "MambaKey v1.9.21 已发布",
-      "identifier": "mambakey-release-v1.9.21-b26122805",
+      "identifier": "mambakey-release-v1.9.21-b26122806",
       "caption": "空调面板可直接调温和定时，首页同步显示预约时间和正在使用的座椅数。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-      "date": "2026-12-28T00:01:18Z",
+      "date": "2026-12-28T01:25:31Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
