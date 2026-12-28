@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.21",
-      "versionDate": "2026-12-28T03:16:48Z",
-      "versionDescription": "空调面板可直接调温和定时，首页同步显示预约时间和正在使用的座椅数。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.21/MambaKey_v1.9.21_iOS_b26122807_unsigned.ipa",
-      "size": 22683228,
+      "version": "1.9.22",
+      "versionDate": "2026-12-28T13:33:03Z",
+      "versionDescription": "保存空调预约前，可同时核对日期、时间、温度和时长。折叠屏上能直接打开座椅和预约。已安装 v1.9.20 或 v1.9.21 正式完整版可直接热更新。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.22/MambaKey_v1.9.22_iOS_b26122812_unsigned.ipa",
+      "size": 22761831,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.22",
+          "buildVersion": "26122812",
+          "date": "2026-12-28T13:33:03Z",
+          "localizedDescription": "保存空调预约前，可同时核对日期、时间、温度和时长。折叠屏上能直接打开座椅和预约。已安装 v1.9.20 或 v1.9.21 正式完整版可直接热更新。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.22/MambaKey_v1.9.22_iOS_b26122812_unsigned.ipa",
+          "size": 22761831,
+          "minOSVersion": "17.0",
+          "sha256": "fbdcc6e0210099d53e33b5efb3870a7b7b524c2363bb0f96783ec900392b9d9c"
+        },
         {
           "version": "1.9.21",
           "buildVersion": "26122807",
@@ -145,10 +155,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.21 已发布",
-      "identifier": "mambakey-release-v1.9.21-b26122807",
-      "caption": "空调面板可直接调温和定时，首页同步显示预约时间和正在使用的座椅数。首页只保留一个哨兵开关。已安装 v1.9.20 正式完整版可直接热更新。",
-      "date": "2026-12-28T03:16:48Z",
+      "title": "MambaKey v1.9.22 已发布",
+      "identifier": "mambakey-release-v1.9.22-b26122812",
+      "caption": "保存空调预约前，可同时核对日期、时间、温度和时长。折叠屏上能直接打开座椅和预约。已安装 v1.9.20 或 v1.9.21 正式完整版可直接热更新。",
+      "date": "2026-12-28T13:33:03Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
