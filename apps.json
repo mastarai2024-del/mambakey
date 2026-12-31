@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.23",
-      "versionDate": "2026-12-31T01:54:48Z",
-      "versionDescription": "车况页新增动力电池健康度和低压电瓶读数。充电时可查看电压、电流和预计剩余时间。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.23/MambaKey_v1.9.23_iOS_b26123101_unsigned.ipa",
-      "size": 22767760,
+      "version": "1.9.24",
+      "versionDate": "2026-12-31T13:41:10Z",
+      "versionDescription": "行程电费只计行驶耗电，车况页按车辆实际返回的读数显示电池状态。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.24/MambaKey_v1.9.24_iOS_b26123103_unsigned.ipa",
+      "size": 22821095,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.24",
+          "buildVersion": "26123103",
+          "date": "2026-12-31T13:41:10Z",
+          "localizedDescription": "行程电费只计行驶耗电，车况页按车辆实际返回的读数显示电池状态。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.24/MambaKey_v1.9.24_iOS_b26123103_unsigned.ipa",
+          "size": 22821095,
+          "minOSVersion": "17.0",
+          "sha256": "a68a744bd62eebe968b8825260e689686dfcc499d2ad0fcf422e5725504069bf"
+        },
         {
           "version": "1.9.23",
           "buildVersion": "26123101",
@@ -165,10 +175,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.23 已发布",
-      "identifier": "mambakey-release-v1.9.23-b26123101",
-      "caption": "车况页新增动力电池健康度和低压电瓶读数。充电时可查看电压、电流和预计剩余时间。",
-      "date": "2026-12-31T01:54:48Z",
+      "title": "MambaKey v1.9.24 已发布",
+      "identifier": "mambakey-release-v1.9.24-b26123103",
+      "caption": "行程电费只计行驶耗电，车况页按车辆实际返回的读数显示电池状态。",
+      "date": "2026-12-31T13:41:10Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
