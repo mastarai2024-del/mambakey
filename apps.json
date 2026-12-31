@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.24",
-      "versionDate": "2026-12-31T13:41:10Z",
-      "versionDescription": "行程电费只计行驶耗电，车况页按车辆实际返回的读数显示电池状态。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.24/MambaKey_v1.9.24_iOS_b26123103_unsigned.ipa",
-      "size": 22821095,
-      "minOSVersion": "17.0",
+      "version": "1.9.25",
+      "versionDate": "2027-01-01T00:15:00Z",
+      "versionDescription": "新增 iOS 16.0 原生兼容支持，补齐页面尺寸、扫码方向与小组件兼容回退；同步修复鸿蒙热更新底层故障。iOS 16 设备与所有旧版鸿蒙须安装本版完整包。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.25/MambaKey_v1.9.25_iOS_b27010101_unsigned.ipa",
+      "size": 22808338,
+      "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "1.9.25",
+          "buildVersion": "27010101",
+          "date": "2027-01-01T00:15:00Z",
+          "localizedDescription": "新增 iOS 16.0 原生兼容支持，补齐页面尺寸、扫码方向与小组件兼容回退；同步修复鸿蒙热更新底层故障。iOS 16 设备与所有旧版鸿蒙须安装本版完整包。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.25/MambaKey_v1.9.25_iOS_b27010101_unsigned.ipa",
+          "size": 22808338,
+          "minOSVersion": "16.0",
+          "sha256": "812dfc41ff4cd474d76fd6b1704cba754d22485890f93817533331feec0a94f2"
+        },
         {
           "version": "1.9.24",
           "buildVersion": "26123103",
@@ -116,46 +126,6 @@
           "size": 22654065,
           "minOSVersion": "17.0",
           "sha256": "068bd05b840afdb5c36f9641bc64745dfb2e280cde0c6cd70628865cd5dae447"
-        },
-        {
-          "version": "1.9.15",
-          "buildVersion": "26122510",
-          "date": "2026-12-25T15:58:55Z",
-          "localizedDescription": "修复切车后重复发送、旧车辆列表覆盖当前选择、桌面锁态和预约执行问题。请沿用原应用标识和签名重签。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.15/MambaKey_v1.9.15_iOS_b26122510_unsigned.ipa",
-          "size": 22126779,
-          "minOSVersion": "17.0",
-          "sha256": "107cdcb92c8d29c20566c5d4f3e7bdc6a4ea2b81d5bf34817ebf7748cf10cbc5"
-        },
-        {
-          "version": "1.9.14",
-          "buildVersion": "26122508",
-          "date": "2026-12-25T14:47:59Z",
-          "localizedDescription": "修复桌面控车、空调预约、重新登录和手工补记。请沿用原签名身份重签安装，核对车辆后重新保存预约。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.14/MambaKey_v1.9.14_iOS_b26122508_unsigned.ipa",
-          "size": 22075340,
-          "minOSVersion": "17.0",
-          "sha256": "78d16a98fe88bcd883555228f6c3207dcea6e91b4460c1e7027f9291928bd6c6"
-        },
-        {
-          "version": "1.9.13",
-          "buildVersion": "26122506",
-          "date": "2026-12-25T14:08:57Z",
-          "localizedDescription": "同步 v1.9.13 版本与热更新配置；本次智韭车联投屏入口仅限安卓完整版，已安装 v1.9.12 的 iOS 设备可直接热更新至 v1.9.13-h1。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.13/MambaKey_v1.9.13_iOS_b26122506_unsigned.ipa",
-          "size": 22034817,
-          "minOSVersion": "17.0",
-          "sha256": "512855e16fc67b92ceef54494432cd59e1ee0d99465d4e331d519fb47b16de83"
-        },
-        {
-          "version": "1.9.12",
-          "buildVersion": "26122504",
-          "date": "2026-12-25T13:11:30Z",
-          "localizedDescription": "修复首次刷新先失败、再点即成功问题：增强幂等查询断链重试与新连接重签、V5 瞬态容错与 5 轮唤醒续期，并支持失败后立即重试。三端旧版须先安装 v1.9.12 完整版，再检查并获取热更新 v1.9.12-h1。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.12/MambaKey_v1.9.12_iOS_b26122504_unsigned.ipa",
-          "size": 22020298,
-          "minOSVersion": "17.0",
-          "sha256": "a72f773b53b1ef8c0b4d71a1650b5428ff43ce7621bef36241d3edaf2fa21ce9"
         }
       ],
       "appPermissions": {
@@ -175,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.24 已发布",
-      "identifier": "mambakey-release-v1.9.24-b26123103",
-      "caption": "行程电费只计行驶耗电，车况页按车辆实际返回的读数显示电池状态。",
-      "date": "2026-12-31T13:41:10Z",
+      "title": "MambaKey v1.9.25 已发布",
+      "identifier": "mambakey-release-v1.9.25-b27010101",
+      "caption": "新增 iOS 16.0 原生兼容支持，补齐页面尺寸、扫码方向与小组件兼容回退；同步修复鸿蒙热更新底层故障。iOS 16 设备与所有旧版鸿蒙须安装本版完整包。",
+      "date": "2027-01-01T00:15:00Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
