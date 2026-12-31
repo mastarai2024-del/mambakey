@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.22",
-      "versionDate": "2026-12-28T13:33:03Z",
-      "versionDescription": "保存空调预约前，可同时核对日期、时间、温度和时长。折叠屏上能直接打开座椅和预约。已安装 v1.9.20 或 v1.9.21 正式完整版可直接热更新。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.22/MambaKey_v1.9.22_iOS_b26122812_unsigned.ipa",
-      "size": 22761831,
+      "version": "1.9.23",
+      "versionDate": "2026-12-31T01:54:48Z",
+      "versionDescription": "车况页新增动力电池健康度和低压电瓶读数。充电时可查看电压、电流和预计剩余时间。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.23/MambaKey_v1.9.23_iOS_b26123101_unsigned.ipa",
+      "size": 22767760,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.9.23",
+          "buildVersion": "26123101",
+          "date": "2026-12-31T01:54:48Z",
+          "localizedDescription": "车况页新增动力电池健康度和低压电瓶读数。充电时可查看电压、电流和预计剩余时间。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.23/MambaKey_v1.9.23_iOS_b26123101_unsigned.ipa",
+          "size": 22767760,
+          "minOSVersion": "17.0",
+          "sha256": "500b3d419a67ec9b6b4f92c4fe2050ad0671cca0295ddb1a30bcaa8326e61606"
+        },
         {
           "version": "1.9.22",
           "buildVersion": "26122812",
@@ -155,10 +165,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.22 已发布",
-      "identifier": "mambakey-release-v1.9.22-b26122812",
-      "caption": "保存空调预约前，可同时核对日期、时间、温度和时长。折叠屏上能直接打开座椅和预约。已安装 v1.9.20 或 v1.9.21 正式完整版可直接热更新。",
-      "date": "2026-12-28T13:33:03Z",
+      "title": "MambaKey v1.9.23 已发布",
+      "identifier": "mambakey-release-v1.9.23-b26123101",
+      "caption": "车况页新增动力电池健康度和低压电瓶读数。充电时可查看电压、电流和预计剩余时间。",
+      "date": "2026-12-31T01:54:48Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
