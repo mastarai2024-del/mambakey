@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.25",
-      "versionDate": "2027-01-01T00:15:00Z",
-      "versionDescription": "新增 iOS 16.0 原生兼容支持，补齐页面尺寸、扫码方向与小组件兼容回退；同步修复鸿蒙热更新底层故障。iOS 16 设备与所有旧版鸿蒙须安装本版完整包。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.25/MambaKey_v1.9.25_iOS_b27010101_unsigned.ipa",
-      "size": 22808338,
+      "version": "1.9.26",
+      "versionDate": "2027-01-01T13:55:00Z",
+      "versionDescription": "修复三端远程开锁等待卡顿、门锁状态回跳、停放超期误显控制待同步与挡位待更新，以及车端小幅时钟偏差与门锁超时脱困重试。三端旧版需先安装 v1.9.26 完整版。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.26/MambaKey_v1.9.26_iOS_b27010102_unsigned.ipa",
+      "size": 22829533,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "1.9.26",
+          "buildVersion": "27010102",
+          "date": "2027-01-01T13:55:00Z",
+          "localizedDescription": "修复三端远程开锁等待卡顿、门锁状态回跳、停放超期误显控制待同步与挡位待更新，以及车端小幅时钟偏差与门锁超时脱困重试。三端旧版需先安装 v1.9.26 完整版。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.26/MambaKey_v1.9.26_iOS_b27010102_unsigned.ipa",
+          "size": 22829533,
+          "minOSVersion": "16.0",
+          "sha256": "e1a77815230edabd06f11e8c34e1f25ae90126ff83da7663715d1418e2617149"
+        },
         {
           "version": "1.9.25",
           "buildVersion": "27010101",
@@ -116,16 +126,6 @@
           "size": 22622704,
           "minOSVersion": "17.0",
           "sha256": "f763c760714dc269504cb42e0ae934527b9b540d036138701f721e032ea47482"
-        },
-        {
-          "version": "1.9.16",
-          "buildVersion": "26122601",
-          "date": "2026-12-25T23:21:30Z",
-          "localizedDescription": "泊影首页新增七种车模视角和弧形调温，适配 Duo 内外屏。签到与停充结果核对有变，请先安装完整版。请沿用原应用标识和签名重签。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.16/MambaKey_v1.9.16_iOS_b26122601_unsigned.ipa",
-          "size": 22654065,
-          "minOSVersion": "17.0",
-          "sha256": "068bd05b840afdb5c36f9641bc64745dfb2e280cde0c6cd70628865cd5dae447"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.25 已发布",
-      "identifier": "mambakey-release-v1.9.25-b27010101",
-      "caption": "新增 iOS 16.0 原生兼容支持，补齐页面尺寸、扫码方向与小组件兼容回退；同步修复鸿蒙热更新底层故障。iOS 16 设备与所有旧版鸿蒙须安装本版完整包。",
-      "date": "2027-01-01T00:15:00Z",
+      "title": "MambaKey v1.9.26 已发布",
+      "identifier": "mambakey-release-v1.9.26-b27010102",
+      "caption": "修复三端远程开锁等待卡顿、门锁状态回跳、停放超期误显控制待同步与挡位待更新，以及车端小幅时钟偏差与门锁超时脱困重试。三端旧版需先安装 v1.9.26 完整版。",
+      "date": "2027-01-01T13:55:00Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
