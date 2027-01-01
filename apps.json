@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.26",
-      "versionDate": "2027-01-01T13:55:00Z",
-      "versionDescription": "修复三端远程开锁等待卡顿、门锁状态回跳、停放超期误显控制待同步与挡位待更新，以及车端小幅时钟偏差与门锁超时脱困重试。三端旧版需先安装 v1.9.26 完整版。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.26/MambaKey_v1.9.26_iOS_b27010102_unsigned.ipa",
-      "size": 22829533,
+      "version": "1.9.27",
+      "versionDate": "2027-01-01T15:10:00Z",
+      "versionDescription": "加固冷启动缓存门锁防护、远程开锁 15 秒防回跳与上电静止安全拦截一致性；完善多车切换状态清理、迟到超时与重试换号穿透及尾门/车窗超时重试。",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.27/MambaKey_v1.9.27_iOS_b27010104_unsigned.ipa",
+      "size": 22845493,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "1.9.27",
+          "buildVersion": "27010104",
+          "date": "2027-01-01T15:10:00Z",
+          "localizedDescription": "加固冷启动缓存门锁防护、远程开锁 15 秒防回跳与上电静止安全拦截一致性；完善多车切换状态清理、迟到超时与重试换号穿透及尾门/车窗超时重试。",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.27/MambaKey_v1.9.27_iOS_b27010104_unsigned.ipa",
+          "size": 22845493,
+          "minOSVersion": "16.0",
+          "sha256": "73c500453b8ce6db4f86ba477e96593d89c52f1386ca3faf9a15c72804062772"
+        },
         {
           "version": "1.9.26",
           "buildVersion": "27010102",
@@ -116,16 +126,6 @@
           "size": 22686247,
           "minOSVersion": "17.0",
           "sha256": "68ce596d63186d01d8772019097467154d6e9b37c17f0d403ed0d3c0c544a282"
-        },
-        {
-          "version": "1.9.17",
-          "buildVersion": "26122603",
-          "date": "2026-12-26T07:56:03Z",
-          "localizedDescription": "修复寻车导航可能沿用旧位置的问题。选择地图时，如果切换了车辆或账号，或车辆位置有变化，请按提示重新选择。iPhone Duo 外屏上，地图的居中按钮与车名分开显示。后台检查更新时，登录页不再跳回顶部。编辑快捷控车时，操作提示不再遮住移除按钮。已安装 v1.9.16 可直接热更新。更早版本请下载完整版，沿用原应用标识和签名身份重签。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.17/MambaKey_v1.9.17_iOS_b26122603_unsigned.ipa",
-          "size": 22622704,
-          "minOSVersion": "17.0",
-          "sha256": "f763c760714dc269504cb42e0ae934527b9b540d036138701f721e032ea47482"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.26 已发布",
-      "identifier": "mambakey-release-v1.9.26-b27010102",
-      "caption": "修复三端远程开锁等待卡顿、门锁状态回跳、停放超期误显控制待同步与挡位待更新，以及车端小幅时钟偏差与门锁超时脱困重试。三端旧版需先安装 v1.9.26 完整版。",
-      "date": "2027-01-01T13:55:00Z",
+      "title": "MambaKey v1.9.27 已发布",
+      "identifier": "mambakey-release-v1.9.27-b27010104",
+      "caption": "加固冷启动缓存门锁防护、远程开锁 15 秒防回跳与上电静止安全拦截一致性；完善多车切换状态清理、迟到超时与重试换号穿透及尾门/车窗超时重试。",
+      "date": "2027-01-01T15:10:00Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
