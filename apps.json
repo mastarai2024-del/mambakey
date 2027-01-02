@@ -20,13 +20,23 @@
       "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
       "tintColor": "#111315",
       "category": "utilities",
-      "version": "1.9.27",
-      "versionDate": "2027-01-01T15:10:00Z",
-      "versionDescription": "加固冷启动缓存门锁防护、远程开锁 15 秒防回跳与上电静止安全拦截一致性；完善多车切换状态清理、迟到超时与重试换号穿透及尾门/车窗超时重试。",
-      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.27/MambaKey_v1.9.27_iOS_b27010104_unsigned.ipa",
-      "size": 22845493,
+      "version": "1.9.28",
+      "versionDate": "2027-01-02T10:05:00Z",
+      "versionDescription": "1. 充电账本自动联动行程预估电费（公充/家充/改实付即时同步，同日多段独立计价，30天无记录回退默认电价）；2. 单价标签按来源直达对应账单或电价设置，已装 v1.9.27 可直接热更新生效",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.28/MambaKey_v1.9.28_iOS_b27010201_unsigned.ipa",
+      "size": 22851124,
       "minOSVersion": "16.0",
       "versions": [
+        {
+          "version": "1.9.28",
+          "buildVersion": "27010201",
+          "date": "2027-01-02T10:05:00Z",
+          "localizedDescription": "1. 充电账本自动联动行程预估电费（公充/家充/改实付即时同步，同日多段独立计价，30天无记录回退默认电价）；2. 单价标签按来源直达对应账单或电价设置，已装 v1.9.27 可直接热更新生效",
+          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.28/MambaKey_v1.9.28_iOS_b27010201_unsigned.ipa",
+          "size": 22851124,
+          "minOSVersion": "16.0",
+          "sha256": "af52f812c99e6af17f6a0e618ba327c2ac94d0b0f8b17f02972ae6bb8655e86d"
+        },
         {
           "version": "1.9.27",
           "buildVersion": "27010104",
@@ -116,16 +126,6 @@
           "size": 22686466,
           "minOSVersion": "17.0",
           "sha256": "5d2b0e236c0455f39735d303de355e150f5d7150655a36bea2c70d4fa2bbf02f"
-        },
-        {
-          "version": "1.9.18",
-          "buildVersion": "26122606",
-          "date": "2026-12-26T13:56:32Z",
-          "localizedDescription": "行程、充电和我的改版。修复停车后挡位显示滞后，改进找桩、充电补记和检查更新。",
-          "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.18/MambaKey_v1.9.18_iOS_b26122606_unsigned.ipa",
-          "size": 22686247,
-          "minOSVersion": "17.0",
-          "sha256": "68ce596d63186d01d8772019097467154d6e9b37c17f0d403ed0d3c0c544a282"
         }
       ],
       "appPermissions": {
@@ -145,10 +145,10 @@
   ],
   "news": [
     {
-      "title": "MambaKey v1.9.27 已发布",
-      "identifier": "mambakey-release-v1.9.27-b27010104",
-      "caption": "加固冷启动缓存门锁防护、远程开锁 15 秒防回跳与上电静止安全拦截一致性；完善多车切换状态清理、迟到超时与重试换号穿透及尾门/车窗超时重试。",
-      "date": "2027-01-01T15:10:00Z",
+      "title": "MambaKey v1.9.28 已发布",
+      "identifier": "mambakey-release-v1.9.28-b27010201",
+      "caption": "1. 充电账本自动联动行程预估电费（公充/家充/改实付即时同步，同日多段独立计价，30天无记录回退默认电价）；2. 单价标签按来源直达对应账单或电价设置，已装 v1.9.27 可直接热更新生效",
+      "date": "2027-01-02T10:05:00Z",
       "tintColor": "#111315",
       "appID": "com.im.carcontrol.ios",
       "notify": false
